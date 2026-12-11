@@ -1,0 +1,47 @@
+{
+  "classification": "local_contract_passed",
+  "checks": {
+    "response": true,
+    "physical_energy": true,
+    "node_energy": true,
+    "momentum": true,
+    "axis": true,
+    "geometry": true,
+    "strong_load": true,
+    "stored_work": true
+  },
+  "maxima": {
+    "position": 0.0005209799900037977,
+    "velocity": 0.0005247463846489852,
+    "node_energy": 3.561218307878462e-15,
+    "physical_energy": 0.0013676042390490457,
+    "momentum": 1.91599402259634e-16,
+    "axis": 0.0,
+    "stored_work": 9.496582154342565e-16
+  },
+  "cells": 32,
+  "initial_velocity_interpolation_relative": 0.00025296698100111463,
+  "initial_physical_energy_J": 489676.50346657593,
+  "mass_kg": 386.80859547324326,
+  "analytic_mass_kg": 386.80859547324326,
+  "strong_load_relative": 6.686380506856922e-13,
+  "min_J": 1.0,
+  "source_sha256": {
+    "tests/test_g011_corner_axis_mms.py": "b5e6db2fffe8d50674f4291183ba055bb6a9106ec305b02cd2f3209dc2b8fee5",
+    "tests/test_g011_staggered_annulus.py": "538edf8223c2dd26fce4dd1881d2c5537e9280f10c59ab8da2500c3c1db0380f",
+    "reports/g011/corner_axis_mms_spec.md": "acc6a2afc351cba5faf465df3c0f35bc8a06508b1ab8c96025545b93d863b877",
+    "run_sim.py": "68e612287c689971443f8b2be18637418d4089a6e5608b1fd3b307d7069a5b06",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "runtime_s": 181.62870561191812,
+  "peak_rss_kb": 230340,
+  "nfev": 6002,
+  "accepted_steps": 400,
+  "N": 1,
+  "T": 1,
+  "production_gate": "HOLD",
+  "downstream_allowed": false,
+  "termination": "completed_actual_axis_manufactured_host_dynamics",
+  "reference": "Independent finite strong Piola body/traction manufactured response, not free release or production",
+  "state_sha256": "27c553288e506e293f078ca96bb36caebe45173014389a19d71bceb630be34c0"
+}

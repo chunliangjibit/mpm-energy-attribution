@@ -1,0 +1,35 @@
+{
+  "classification": "diagnostic_only",
+  "checks": {
+    "energy": true,
+    "momentum": true,
+    "geometry": true,
+    "event": true,
+    "initial_gap": true
+  },
+  "first_touch_s": 3.0000000000000004e-05,
+  "final_release_s": 0.0031450000000000002,
+  "closure_count": 1,
+  "release_count": 1,
+  "max_penetration_m": 0.0019887308500770163,
+  "total_body0_impulse_Ns": -8509.74844507404,
+  "final_body0_mean_speed_mps": -0.999990445042334,
+  "final_body1_mean_speed_mps": 0.9999904450423334,
+  "max_energy_relative": 2.924345669930391e-09,
+  "max_momentum_balance_Ns": 5.796579633388782e-12,
+  "event_sample_uncertainty_s": 5e-06,
+  "nfev": 63041,
+  "source_sha256": {
+    "tests/test_g012_two_body_reference.py": "fe88b98cd4f145574e8d2af05510699fc0306a6afafe5908c342b941cf19c744",
+    "tests/test_axisymmetric_elastic_reference.py": "85ac8a71d68b0bfb0884a4a97fbbfbcad240b6f5cdcd8ee394177691199fa7ef",
+    "reports/g012/two_body_surface_spec.md": "e560530cbee0ce3cc3394a6083d2000a5a6804d705fa71157cc7b002b361292b",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "state_sha256": "60e4773859b86a5f7106731ba338ac45a0d5e2cd718499dcbd6e3654ff560645",
+  "runtime_s": 134.30334114702418,
+  "peak_rss_kib": 101444,
+  "N": 1,
+  "T": 1,
+  "termination": "completed_independent_two_body_FE_cycle",
+  "production_gate": "HOLD"
+}

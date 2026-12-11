@@ -1,0 +1,66 @@
+  step 0/16890 t=0.0us ep_max=0.000 K=1.86e+02 U=6.34e-32 Wp=0.00e+00 wall=0.0s
+  step 1689/16890 t=8.0us ep_max=6.112 K=1.53e+02 U=5.07e+00 Wp=2.68e+01 wall=79.5s
+  step 3378/16890 t=16.0us ep_max=21.476 K=1.21e+02 U=2.19e+01 Wp=5.87e+01 wall=174.3s
+  step 5067/16890 t=24.0us ep_max=42.509 K=9.72e+01 U=2.04e+02 Wp=1.24e+02 wall=265.8s
+  step 6756/16890 t=32.0us ep_max=51.295 K=7.87e+01 U=4.15e+02 Wp=2.09e+02 wall=358.3s
+  step 8445/16890 t=40.0us ep_max=52.522 K=4.22e+01 U=4.44e+02 Wp=2.80e+02 wall=449.8s
+  step 10134/16890 t=48.0us ep_max=53.070 K=2.06e+01 U=4.27e+02 Wp=3.10e+02 wall=529.3s
+  step 11823/16890 t=56.0us ep_max=53.466 K=6.29e+00 U=4.22e+02 Wp=3.30e+02 wall=610.2s
+  step 13512/16890 t=64.0us ep_max=54.324 K=3.91e-01 U=4.19e+02 Wp=3.43e+02 wall=684.5s
+  step 15201/16890 t=72.0us ep_max=55.461 K=3.93e-01 U=4.14e+02 Wp=3.47e+02 wall=760.4s
+  step 16889/16890 t=80.0us ep_max=56.384 K=3.76e-01 U=4.10e+02 Wp=3.51e+02 wall=878.9s
+{
+ "status": "completed",
+ "material": "copper",
+ "dx": 0.0002,
+ "dt": 4.736447585246593e-09,
+ "nsteps": 16890,
+ "t_end": 7.999859971481496e-05,
+ "n_particles": 9652,
+ "wall_time_s": 878.8750231266022,
+ "scheme": "flip",
+ "wall": "penalty",
+ "peak_rss_mib": 54.953125,
+ "geometry": {
+  "length": 0.0254,
+  "radius": 0.0038
+ },
+ "initial_K": 185.93686643407153,
+ "final": {
+  "K": 0.37591710067157486,
+  "U": 409.52529224331846,
+  "U_elastic": 409.5248577968545,
+  "U_wall": 0.0004344464639586823,
+  "Wp": 351.29216728063966,
+  "Ka": 0.0,
+  "ep_max": 56.38423954355715,
+  "length": 0.03487471265071825,
+  "diameter": 0.01301196521866531,
+  "bulge": 0.00993183959652408,
+  "radius_max": 0.006505982609332655,
+  "axial_momentum": 0.07731042008744368,
+  "Wp_trapezoid": 389.5110575021556
+ },
+ "experiment": {
+  "length": 0.0162,
+  "diameter": 0.0135,
+  "bulge": 0.0101
+ },
+ "mean_error": 0.40185343653656996,
+ "cumulative": {
+  "L_s": 22934.75463982884,
+  "L_f": -22304.87774330419,
+  "L_axis": 6.883197984813506,
+  "L_wall": 0.0
+ },
+ "transfer_signed": true,
+ "dK_tr_cumulative": -635.7781603331548,
+ "k_wall": 2.875e+19,
+ "flip_beta": 0.99,
+ "kinetic_identity_worst": 0.9999999999999998,
+ "kinetic_identity_worst_loaded": 0.0907924077895459,
+ "vmax": 3287.0576568618194,
+ "cp": 4222.573910096114,
+ "net_residual_J": 1212.0166047000203,
+ "net_residual_frac": 6.518430841308011
+}

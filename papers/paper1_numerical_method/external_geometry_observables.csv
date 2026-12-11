@@ -1,0 +1,6 @@
+observable,unit,max_common_time_absolute_difference,interpretation,common_times
+min_gap_m,m,7.072858245047387e-12,minimum signed normal gap,50001
+contact_potential_J,J,1.41367613082366e-06,stored contact potential,50001
+velocity_rms,m/s,4.473810211180762e-09,difference of unweighted component RMS magnitudes; not field RMS error,50001
+position_rms,m,9.83336675974833e-14,difference of unweighted displacement component RMS magnitudes; not field RMS error,50001
+mechanical_delta_J,J,1.082084963854868e-07,difference of absolute H_h changes; identical initial H_h,50001

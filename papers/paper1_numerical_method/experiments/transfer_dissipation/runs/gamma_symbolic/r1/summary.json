@@ -1,0 +1,68 @@
+{
+ "reduced_model": {
+  "closed_form": "Y**2*(1 - lm)*(-lp + 1 + p*(1 - lm)/lm**2)/(-lm + lp)**2",
+  "diff": "0",
+  "ok": true
+ },
+ "series": {
+  "terms": {
+   "q^0 eps^0": {
+    "series": "-theta**2/8 + I*theta/4",
+    "omitted": "0",
+    "omitted_min_theta_order": null,
+    "required_min": 3,
+    "ok": true
+   },
+   "q^1 eps^0": {
+    "series": "theta**2/16 - I*theta/4 - 1/4",
+    "omitted": "theta**2/16",
+    "omitted_min_theta_order": 2,
+    "required_min": 2,
+    "ok": true
+   },
+   "q^0 eps^1": {
+    "series": "-theta**2/16 + 5*I*theta/24 + 1/4 - I/(4*theta)",
+    "omitted": "-theta**2/16",
+    "omitted_min_theta_order": 2,
+    "required_min": 2,
+    "ok": true
+   },
+   "q^0 eps^2": {
+    "series": "-53*theta**2/960 + 19*I*theta/96 + 13/48 - 5*I/(16*theta) - 1/(8*theta**2)",
+    "omitted": "-53*theta**2/960 + 19*I*theta/96 + 13/48",
+    "omitted_min_theta_order": 0,
+    "required_min": 0,
+    "ok": true
+   },
+   "q^1 eps^1": {
+    "series": "3*theta**2/32 - 11*I*theta/24 - 5/8 + I/(4*theta)",
+    "omitted": "3*theta**2/32 - 11*I*theta/24",
+    "omitted_min_theta_order": 1,
+    "required_min": 1,
+    "ok": true
+   },
+   "q^2 eps^0": {
+    "series": "0",
+    "omitted": "0",
+    "omitted_min_theta_order": null,
+    "required_min": -99,
+    "ok": true
+   }
+  },
+  "ok": true
+ },
+ "stencil": {
+  "moments": {
+   "M0": "1",
+   "M1": "0",
+   "M2": "1/4",
+   "M3": "-(t - 1)*(2*t - 3)*(2*t - 1)/4",
+   "M4": "(12*t**4 - 48*t**3 + 66*t**2 - 36*t + 7)/4"
+  },
+  "cv2": "kappa**4*(t**4/4 - t**3 + 11*t**2/8 - 3*t/4 + 31/192) - kappa**2/4 + 1",
+  "ce2": "kappa**6*(-t**2/6 + t/3 - 11/90) + kappa**4*(t**2 - 2*t + 2/3) + kappa**2",
+  "Y_p": "kappa**3*(I*t**3/3 - I*t**2 + 11*I*t/12 - I/4) + kappa**2/8 + 1",
+  "leading_independent_of_t": true
+ },
+ "passed": true
+}

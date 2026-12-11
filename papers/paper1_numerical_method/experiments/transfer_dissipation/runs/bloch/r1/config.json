@@ -1,0 +1,62 @@
+{
+ "kh": [
+  0.39269908169872414,
+  0.19634954084936207,
+  0.09817477042468103,
+  0.04908738521234052
+ ],
+ "Cr": [
+  0.0001,
+  0.01,
+  0.0625,
+  0.125,
+  0.25,
+  0.5,
+  0.75
+ ],
+ "cases": [
+  {
+   "scheme": "apic",
+   "ppc": 2,
+   "offset": 0.5,
+   "basis": "quad"
+  },
+  {
+   "scheme": "apic",
+   "ppc": 2,
+   "offset": 0.381,
+   "basis": "quad"
+  },
+  {
+   "scheme": "pic",
+   "ppc": 2,
+   "offset": 0.5,
+   "basis": "quad"
+  },
+  {
+   "scheme": "flip",
+   "alpha": 0.99,
+   "ppc": 2,
+   "offset": 0.5,
+   "basis": "quad"
+  },
+  {
+   "scheme": "apic",
+   "ppc": 2,
+   "offset": 0.5,
+   "basis": "cubic"
+  },
+  {
+   "scheme": "apic",
+   "ppc": 3,
+   "offset": 0.5,
+   "basis": "quad"
+  },
+  {
+   "scheme": "apic",
+   "ppc": 4,
+   "offset": 0.5,
+   "basis": "quad"
+  }
+ ]
+}

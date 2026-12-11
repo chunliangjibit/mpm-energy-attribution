@@ -1,0 +1,16 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "10",
+    "python3",
+    "run_transfer_audit.py",
+    "--run-id",
+    "closeout_r1"
+  ],
+  "cwd": ".",
+  "pid": 3317388,
+  "exit_code": 0,
+  "runtime_s": 0.16733483504503965,
+  "peak_rss_kib": 52992
+}

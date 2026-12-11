@@ -1,0 +1,10 @@
+{
+  "reference_case": "reports/g012/two_body_FE8_cycle_r1",
+  "reference_state": {
+    "path": "reports/g012/two_body_FE8_cycle_r1/state.snapshot.npz",
+    "sha256": "348d691aa5a268ed897a39b2863459d0e81e89947bc9f759d5582be6bcb5732a",
+    "role": "independent FE comparator; evaluated only at matching full endpoint"
+  },
+  "independent_reference_evaluated": true,
+  "resumed_from": null
+}

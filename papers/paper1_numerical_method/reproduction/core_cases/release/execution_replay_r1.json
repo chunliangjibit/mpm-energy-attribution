@@ -1,0 +1,27 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "10",
+    "python3",
+    "-m",
+    "pytest",
+    "-q",
+    "-s",
+    "-p",
+    "no:cacheprovider",
+    "-c",
+    "/dev/null",
+    "--confcutdir=.",
+    "tests/test_g011_material_release.py"
+  ],
+  "cwd": "reproduction/core_cases/release",
+  "environment": {
+    "G011_RELEASE_MODE": "integral",
+    "G011_RELEASE_OUTPUT": "reproduction/core_cases/release/runs/replay_r1"
+  },
+  "pid": 3317327,
+  "exit_code": 0,
+  "runtime_s": 2.06842973921448,
+  "peak_rss_kib": 148992
+}

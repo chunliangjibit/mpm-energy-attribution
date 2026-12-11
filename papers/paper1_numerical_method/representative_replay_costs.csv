@@ -1,0 +1,4 @@
+case,workload,command_wall_s,peak_rss_MiB,scope
+Identical collision,40000 steps; n=4,240.2564089302905,297.75390625,whole process; startup/compilation/output included; no speedup claim
+Contrasting collision,40000 steps; n=4,597.691720539704,297.8125,whole process; startup/compilation/output included; no speedup claim
+Transfer suite,45 states; 9 trajectories,0.16733483504503965,51.75,whole process; startup/compilation/output included; no speedup claim

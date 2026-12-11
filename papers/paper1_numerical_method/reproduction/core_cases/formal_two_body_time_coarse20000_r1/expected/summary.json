@@ -1,0 +1,86 @@
+{
+  "classification": "candidate_promising",
+  "checks": {
+    "actual_endpoint": true,
+    "physical_energy": true,
+    "axial_momentum": true,
+    "accepted_geometry": true,
+    "next_P2G": true,
+    "post_boundary": true,
+    "internal_contact_action_reaction": true,
+    "no_external_wall_impulse": true
+  },
+  "independent_full_response": {
+    "checks": {
+      "position": true,
+      "velocity": true,
+      "impulse": true,
+      "rebound": true,
+      "penetration": true,
+      "event": true
+    },
+    "max_position_RMS_m": 3.22987392959159e-11,
+    "max_velocity_RMS_mps": 3.924441069783785e-06,
+    "impulse_difference_Ns": 2.298740582773462e-05,
+    "body_contact_impulse_Ns": [
+      -8509.748468061445,
+      8509.748468061445
+    ],
+    "final_body_mean_speed_mps": [
+      -0.9999904504449088,
+      0.999990450444903
+    ],
+    "first_touch_s": 2.5249999999999953e-05,
+    "final_release_s": 0.0031447499999993026,
+    "closure_count": 1,
+    "release_count": 1,
+    "max_penetration_m": 0.0019887311376093997,
+    "reference_summary_sha256": "713ba6b1a5a9291987f1406d572d22627dc1c4c77a2a3673c1810e3fbf379491"
+  },
+  "scope": "formal opt-in same-elastic two-body annular research path, not default grid_node",
+  "steps_requested": 20000,
+  "steps_accepted": 20000,
+  "steps_restored": 0,
+  "endpoint_s": 0.004999999999999837,
+  "termination": "completed_physical_endpoint",
+  "production_gate": "HOLD",
+  "max_physical_energy_relative": 1.585912667492174e-08,
+  "max_momentum_balance_Ns": 2.5580153717886384e-11,
+  "max_next_P2G_feedback": 2.5223436174248847e-15,
+  "max_post_BC_residual": 0.0,
+  "max_gap_feedback": 0.0,
+  "wall_impulse_Ns": 0.0,
+  "body_contact_impulse_Ns": [
+    -8509.748468061445,
+    8509.748468061445
+  ],
+  "source_sha256": {
+    "run_sim.py": "5744e2665a50ea73083ffb56c83c5a71406c8cce2107326dd6ae514b673dc6eb",
+    "config.launch.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "frozen_simulation_code_sha256": "49d59b377b5939f27c8abd7a215c0dc4b5e42b8bc0e68c4dad9d59b8e1181c2e",
+  "frozen_source_files_sha256": {
+    "run_sim.py": "5744e2665a50ea73083ffb56c83c5a71406c8cce2107326dd6ae514b673dc6eb",
+    "mpm/__init__.py": "25cdf70a52bb6d20b7da064875cbc5f05fc9d2b1800fcea2826ab3208c492271",
+    "mpm/config_mpm.py": "7375825a849759fbcdfcb6deeff1367f9c356ac575dbf28a803a410274a5cb95",
+    "mpm/particle_init.py": "a3a60d3ea2d9deaff37528a9a31f8363a60def46c1e734de4af70ff64b427210",
+    "src/__init__.py": "3ae95bd0e1a2bd8267976e0be1e5d28b4f59883195a9828e921dfc7c6a6d1735",
+    "src/contracts.py": "8ac2662da728f1f79919486ed20e3728f8c1166c5cf0a21415bc5bffde2e9505",
+    "src/geometry.py": "998975a853038338a0b1629f5da061553434f305c886207bc8fa3fb90b2635c9",
+    "src/materials.py": "417968a4cafa0441d7a58c3c7f5ca92f85656fdfea42aa057d8994ef534fcfcd",
+    "src/provenance.py": "f88b4a82a6fba39337c9f9dd354cdbf8582e0cd4ed17b79dc77760d9d071e41b"
+  },
+  "resume_state_sha256": null,
+  "state_sha256": "86cbf112e3b0eae98046ec548dade06a898d51b7c9953ed45a808954e10217b7",
+  "runtime_s": 127.25698566669598,
+  "peak_rss_kib": 273504,
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "taichi": [
+      1,
+      7,
+      4
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "reference_case": "reports/g012/two_body_heterogeneous_FE4_cycle_r1",
+  "reference_state": {
+    "path": "reports/g012/two_body_heterogeneous_FE4_cycle_r1/state.snapshot.npz",
+    "sha256": "abe17dd198778a58e4b2035d9debebf6a2befe9f2e0dc0d89a319ba57af8d475",
+    "role": "independent FE comparator; evaluated only at matching full endpoint"
+  },
+  "independent_reference_evaluated": true,
+  "resumed_from": null
+}

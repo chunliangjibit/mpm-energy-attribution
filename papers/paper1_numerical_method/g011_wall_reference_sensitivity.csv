@@ -1,0 +1,3 @@
+coarse_material_cells,fine_material_cells,max_position_RMS_m,max_velocity_RMS_mps,scope
+4,8,1.6487566144289957e-07,0.0004509876184121643,FE sensitivity on common n16 mass measure; not continuum error or candidate formal order
+8,16,4.434345415199546e-08,0.00033109028746596166,FE sensitivity on common n16 mass measure; not continuum error or candidate formal order

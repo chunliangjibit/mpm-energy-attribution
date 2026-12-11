@@ -1,0 +1,7 @@
+{
+  "kind": "analytic_force_free_material_trajectories",
+  "source": "equations in protocol_at_run.md",
+  "scope": "1D periodic, zero stress, no crossing",
+  "feedback_reference": "independent all-node assembly from declared accepted state",
+  "continuum_error_reference": "x=X+t*v0(X), v=v0(X); no reference injected during advance"
+}

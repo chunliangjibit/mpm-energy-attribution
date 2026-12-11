@@ -1,0 +1,11 @@
+{
+  "type": "Independent Q4 spectral spatial scheme actual DOP853 integration",
+  "cells": [
+    16,
+    32
+  ],
+  "rtol": 1e-11,
+  "atol": 1e-13,
+  "endpoint_s": 0.0004935,
+  "source_state_not_borrowed_from_reference": true
+}

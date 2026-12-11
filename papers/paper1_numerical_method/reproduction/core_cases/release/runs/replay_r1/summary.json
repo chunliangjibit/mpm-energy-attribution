@@ -1,0 +1,116 @@
+{
+  "classification": "diagnostic_only",
+  "metrics": [
+    {
+      "cells": 128,
+      "dofs": 130,
+      "dt": 1.25e-09,
+      "steps": 3200,
+      "maxima": {
+        "point_u": 1.2503036427244685e-07,
+        "point_v": 1.6184873899758427,
+        "average_u": 9.105935132928245e-10,
+        "average_v": 0.006512538810265658,
+        "time_u": 8.451001363060597e-12,
+        "time_v": 5.6062373843066875e-05,
+        "energy": 2.223770694407163e-14,
+        "momentum": 3.849770503615914e-14
+      },
+      "checks": {
+        "point": false,
+        "average": true,
+        "time": true,
+        "energy": true,
+        "momentum": true,
+        "geometry": true
+      },
+      "classification": "negative_screen",
+      "wavefront_cells": 12.255213709267196,
+      "initial_projection_m": 6.776263578034403e-20,
+      "minimum_F": 0.9992510716082117,
+      "point_velocity_time_L2": 0.3094749455382623,
+      "temporal_error_time_L2": 1.9327233591433424e-05,
+      "runtime_s": 0.16175590408965945
+    },
+    {
+      "cells": 256,
+      "dofs": 258,
+      "dt": 1.25e-09,
+      "steps": 3200,
+      "maxima": {
+        "point_u": 6.918840724716575e-08,
+        "point_v": 1.661529156878006,
+        "average_u": 1.5048222119305836e-10,
+        "average_v": 0.002566356073324141,
+        "time_u": 3.613610273832571e-11,
+        "time_v": 0.00038372495739278506,
+        "energy": 4.4269509194197294e-14,
+        "momentum": 9.384033894728276e-14
+      },
+      "checks": {
+        "point": false,
+        "average": true,
+        "time": true,
+        "energy": true,
+        "momentum": true,
+        "geometry": true
+      },
+      "classification": "negative_screen",
+      "wavefront_cells": 24.51042741853439,
+      "initial_projection_m": 8.131516293641283e-20,
+      "minimum_F": 0.9992627967432824,
+      "point_velocity_time_L2": 0.2545571627228934,
+      "temporal_error_time_L2": 0.000106593519795485,
+      "runtime_s": 0.3353743623010814
+    },
+    {
+      "cells": 512,
+      "dofs": 514,
+      "dt": 1.25e-09,
+      "steps": 3200,
+      "maxima": {
+        "point_u": 3.474232269193896e-08,
+        "point_v": 1.4926233900942227,
+        "average_u": 2.1657897057652292e-11,
+        "average_v": 0.0006537107012704869,
+        "time_u": 1.0615484881244917e-10,
+        "time_v": 0.002724806814785208,
+        "energy": 2.0693421739580057e-13,
+        "momentum": 1.3235189424491277e-13
+      },
+      "checks": {
+        "point": false,
+        "average": true,
+        "time": true,
+        "energy": true,
+        "momentum": true,
+        "geometry": true
+      },
+      "classification": "negative_screen",
+      "wavefront_cells": 49.02085483706878,
+      "initial_projection_m": 8.131516293641283e-20,
+      "minimum_F": 0.9992638400541529,
+      "point_velocity_time_L2": 0.20204918006683822,
+      "temporal_error_time_L2": 0.0006018921098387962,
+      "runtime_s": 1.2318409541621804
+    }
+  ],
+  "production_gate": "HOLD",
+  "reference": "Exact linear pre-interaction free release; fixed point and fixed domain averages separately",
+  "source_sha256": {
+    "tests/test_g011_material_release.py": "ea08d54ed02ba85b8ff00ab97d6444810965318fa0a20ab88910bc6ba9c9d8d8",
+    "tests/test_g011_material_wave.py": "ba4d129f78f9c2700bf2d5048664f14920cc1487687932ab7108ee8b35797444",
+    "tests/test_g009_material_map.py": "751928c0ad41c8fb9dbf3171497e663cd4a82e189fef52aa52a1b3bc7472781a",
+    "reports/g011/material_dynamics_spec.md": "e54f4702a76bc2b851f5902d2d6d7c94ad4766912a1e8fea5d6b527a8826b409",
+    "run_sim.py": "68e612287c689971443f8b2be18637418d4089a6e5608b1fd3b307d7069a5b06",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "termination": "completed_integral_pilot",
+  "runtime_s": 1.7298820591531694,
+  "peak_rss_kb": 148992,
+  "resource_contract": {
+    "N": 1,
+    "T": 1
+  },
+  "state_sha256": "4d25e5decf5d9ad02becfdc5aaa69ca84eafda5b6371c0eca7fc0287582131ab"
+}

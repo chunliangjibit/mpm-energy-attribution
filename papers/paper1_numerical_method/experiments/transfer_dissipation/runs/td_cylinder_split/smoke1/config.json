@@ -1,0 +1,12 @@
+{
+ "group": "smoke",
+ "cases": [
+  [
+   0.0125,
+   5e-06,
+   5e-06
+  ]
+ ],
+ "t_swap": 0.001125,
+ "base": "td_cylinder.step (r2 case)"
+}

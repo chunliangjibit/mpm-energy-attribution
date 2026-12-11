@@ -1,0 +1,29 @@
+{
+  "classification": "diagnostic_only",
+  "production_gate": "HOLD",
+  "arrival_s": 2.6111335762184313e-06,
+  "jump_amplitude_m_s": 5.989545127255954,
+  "eight_point_jump_rms": 2.994772563627977,
+  "continuous_time_supremum_lower_bound": 1.4973862818139885,
+  "old_gate_m_s": 0.1,
+  "spectral_limit_max_error": 1.7150173485409665,
+  "interpretation": "Continuous finite-dimensional point response cannot satisfy old supremum gate across a reference jump; no claim about integral convergence.",
+  "reference": "Exact characteristic jump limits; independent semidiscrete eigensolution, not numerical time integration",
+  "source_sha256": {
+    "tests/test_g011_release_jump_audit.py": "3f1e954db5c3e6a3e09b1ad509cff18ebd908a2faa735b8f6e97c12022f9aa8c",
+    "tests/test_g011_material_wave.py": "ba4d129f78f9c2700bf2d5048664f14920cc1487687932ab7108ee8b35797444",
+    "tests/test_g009_material_map.py": "751928c0ad41c8fb9dbf3171497e663cd4a82e189fef52aa52a1b3bc7472781a",
+    "run_sim.py": "68e612287c689971443f8b2be18637418d4089a6e5608b1fd3b307d7069a5b06",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188",
+    "reports/g011/material_release_passage/r1/summary.json": "08b5327dccab08a6f920812b1a34133babc4ef065ab208f1f5371c083feb5690",
+    "reports/g011/material_release_passage/r1/config.snapshot.json": "018fb42c083fe3be232db6a89eaec8ec2d26d90338642c1ad779bc011b5d0239"
+  },
+  "runtime_s": 0.0831942898221314,
+  "peak_rss_kb": 137136,
+  "resource_contract": {
+    "N": 1,
+    "T": 1
+  },
+  "termination": "completed_bound_audit",
+  "state_sha256": "c276c576d432c6cad8be2fd5b37fbe8aa4043506fb9f8039a5a60bcd1db62fd0"
+}

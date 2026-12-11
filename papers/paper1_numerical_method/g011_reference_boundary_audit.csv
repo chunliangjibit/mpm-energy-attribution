@@ -1,0 +1,11 @@
+case,cells,endpoint_s,steps,max_position_error_m,max_velocity_error_mps,physical_energy_error_relative,endpoint_position_error_m,endpoint_velocity_error_mps,empirical_velocity_envelope_mps,response_only_empirical_gate,classification,source,spectrum_replay_max_time_u_difference_m,spectrum_replay_max_time_v_difference_mps,endpoint_exact_semidiscrete_velocity_error_mps
+P1_192_full_period,192,8.35562744389898e-05,66846,6.330941433594169e-07,2.321848947888621,0.002435342625035151,2.878068252985978e-07,0.414569600980303,,,negative_screen,reports/g011/staggered_passage192/r1,2.78263872122147e-10,0.0020412457368084048,0.41432845023283493
+SEM32,,2e-06,,1.7379889915481294e-08,0.22471391673187452,,,,0.25588514337725354,False,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+SEM64,,2e-06,,1.345596452572157e-09,0.031171226645379035,,,,0.06234245329075807,True,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+SEM128,,2e-06,,0.0,0.0,,,,0.031171226645379035,True,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+Q1_32,,2e-06,,1.1839868479844022e-07,0.3230973889098534,,,,0.3542686155552324,False,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+Q1_64,,2e-06,,4.147184559171316e-08,0.1752107390787062,,,,0.20638196572408524,False,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+Q1_128,,2e-06,,7.804010976044194e-09,0.05384853775843666,,,,0.0850197644038157,True,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+Q2_32,,2e-06,,4.7573788958323985e-07,1.7889445920410219,,,,1.8201158186864008,False,reference_sensitivity,reports/g011/reference_field_audit/r1,,,
+G008_default,,2e-06,,1.1192776576689957e-06,0.8901096418908016,,,,,,endpoint_reference_only,reports/g011/reference_field_audit/r1,,,
+G008_candidate,,2e-06,,1.4385776172377625e-06,1.4232409407329698,,,,,,endpoint_reference_only,reports/g011/reference_field_audit/r1,,,

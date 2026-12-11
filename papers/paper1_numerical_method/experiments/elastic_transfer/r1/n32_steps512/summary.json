@@ -1,0 +1,27 @@
+{
+  "n": 32,
+  "steps": 512,
+  "dt": 0.001953125,
+  "cfl": 0.0625,
+  "velocity_L2_time": 0.000754473578358706,
+  "position_L2_time": 8.9825327890138e-05,
+  "max_velocity_rms": 0.0013621911363340849,
+  "max_physical_relative_change": 0.019160658621779587,
+  "final_physical_relative_change": -0.018442800847416906,
+  "max_identity_residual": 1.1578940388966286e-18,
+  "max_stage_identity_residual": 3.4897757426877174e-19,
+  "max_momentum": 2.4821453486340017e-17,
+  "min_F": 0.93674535931562,
+  "initial_energy": 0.000986960440108936,
+  "cumulative": {
+    "scatter_loss": 8.986302458343239e-06,
+    "fit_loss": 8.995982278841392e-06,
+    "delta_auxiliary": -1.6853568417638234e-07,
+    "grid_work": -1.3566322206298252e-06,
+    "delta_elastic": 9.680664324291493e-07,
+    "force_storage_residual": -3.8856578820066185e-07,
+    "delta_physical": -1.820231484120808e-05
+  },
+  "termination": "completed_fixed_endpoint",
+  "classification": "independent_elastic_mpm_benchmark"
+}

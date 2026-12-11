@@ -1,0 +1,3 @@
+factor,saved_frames,peak_displacement_difference_m,peak_velocity_difference_mps,peak_history_impulse_difference_Ns,maximum_variant_feedback_ratio,source
+surface4,8,3.071509349456049e-17,1.6456972077872764e-11,2.6716406864579767e-12,2.8505197747316314e-07,reports/g016/factor_surface4_full_audit_r1
+background,8,0.0,0.0,0.0,0.14129724992985676,reports/g016/factor_background_full_audit_r1

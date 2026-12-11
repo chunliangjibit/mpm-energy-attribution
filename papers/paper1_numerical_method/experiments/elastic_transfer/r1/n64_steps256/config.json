@@ -1,0 +1,41 @@
+{
+  "length": 1.0,
+  "rho": 1.0,
+  "modulus": 1.0,
+  "area": 1.0,
+  "amplitude": 0.01,
+  "phase": 0.381,
+  "particles_per_cell": 2,
+  "endpoint": 1.0,
+  "cases": [
+    [
+      32,
+      512
+    ],
+    [
+      64,
+      256
+    ],
+    [
+      64,
+      512
+    ],
+    [
+      64,
+      1024
+    ],
+    [
+      128,
+      512
+    ]
+  ],
+  "workers": 2,
+  "threads": 1,
+  "memory_budget_MiB": 512,
+  "potential": "W(F)=E*(F-1)^2/2 per reference volume",
+  "update": "quadratic APIC; old-stress grid kick; new-grid-velocity drift and F update",
+  "reference": "x=X+A*sin(2*pi*X)*sin(2*pi*t); v=2*pi*A*sin(2*pi*X)*cos(2*pi*t)",
+  "n": 64,
+  "steps": 256,
+  "dt": 0.00390625
+}

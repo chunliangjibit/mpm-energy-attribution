@@ -1,0 +1,18 @@
+{
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "pytest": "9.0.3",
+    "taichi": "1.7.4",
+    "matplotlib": "3.10.8"
+  },
+  "N": 2,
+  "T": 1,
+  "cpu_affinity": [
+    10,
+    12
+  ],
+  "peak_memory_budget_GiB": 6,
+  "constraint": "No production campaign; archived research cases, isolated paper outputs only."
+}

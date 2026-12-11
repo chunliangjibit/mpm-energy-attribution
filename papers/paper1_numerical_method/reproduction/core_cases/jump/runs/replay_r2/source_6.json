@@ -1,0 +1,52 @@
+{
+  "classification": "diagnostic_only",
+  "metrics": [
+    {
+      "cells": 512,
+      "dofs": 514,
+      "dt": 1.25e-09,
+      "steps": 3200,
+      "maxima": {
+        "point_u": 3.474232269193896e-08,
+        "point_v": 1.4926233900942227,
+        "average_u": 2.1657897057652292e-11,
+        "average_v": 0.0006537107012704869,
+        "time_u": 1.0615484881244917e-10,
+        "time_v": 0.002724806814785208,
+        "energy": 2.0693421739580057e-13,
+        "momentum": 1.3235189424491277e-13
+      },
+      "checks": {
+        "point": false,
+        "average": true,
+        "time": true,
+        "energy": true,
+        "momentum": true,
+        "geometry": true
+      },
+      "classification": "negative_screen",
+      "wavefront_cells": 49.02085483706878,
+      "initial_projection_m": 8.131516293641283e-20,
+      "minimum_F": 0.9992638400541529,
+      "runtime_s": 1.0129338449332863
+    }
+  ],
+  "production_gate": "HOLD",
+  "reference": "Exact linear pre-interaction free release; fixed point and fixed domain averages separately",
+  "source_sha256": {
+    "tests/test_g011_material_release.py": "15bff11589c3f5b05429e76fbc43bd71f70b1cd8b02ad26fb7169d88393b3c09",
+    "tests/test_g011_material_wave.py": "ba4d129f78f9c2700bf2d5048664f14920cc1487687932ab7108ee8b35797444",
+    "tests/test_g009_material_map.py": "751928c0ad41c8fb9dbf3171497e663cd4a82e189fef52aa52a1b3bc7472781a",
+    "reports/g011/material_dynamics_spec.md": "7280d43a75e5251432ffc15119d6f76001dccdf2ad83cdd4954fb81aeb203f98",
+    "run_sim.py": "68e612287c689971443f8b2be18637418d4089a6e5608b1fd3b307d7069a5b06",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "termination": "completed_passage_pilot",
+  "runtime_s": 1.0137069679331034,
+  "peak_rss_kb": 141444,
+  "resource_contract": {
+    "N": 1,
+    "T": 1
+  },
+  "state_sha256": "094d9468d8900762ddee42a54c0c90bed0cfc6a021ab71f40c392b91d1565d4d"
+}

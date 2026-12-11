@@ -1,0 +1,24 @@
+{
+  "rho": 7880.0,
+  "E": 282168215015.24634,
+  "strain": 0.0010009281528354252,
+  "L": 0.25,
+  "endpoint": 4e-06,
+  "settings": [
+    [
+      128,
+      1.25e-09
+    ],
+    [
+      256,
+      1.25e-09
+    ],
+    [
+      512,
+      1.25e-09
+    ]
+  ],
+  "point_position_gate": 1e-07,
+  "point_velocity_gate": 0.1,
+  "time_velocity_gate": 0.01
+}

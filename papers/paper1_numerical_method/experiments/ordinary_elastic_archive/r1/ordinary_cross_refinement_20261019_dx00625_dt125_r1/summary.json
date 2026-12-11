@@ -1,0 +1,42 @@
+{
+  "classification": "diagnostic_only",
+  "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 BLIS_NUM_THREADS=1 OMP_DYNAMIC=FALSE MKL_DYNAMIC=FALSE G020_SPATIAL_DX=0.00625 G020_SPATIAL_DT=1.25e-6 G020_SPATIAL_STEPS=1800 G020_REFERENCE_DIR=reports/g020/ordinary_reference_fields_20261018_r1 G020_SPATIAL_OUTPUT=reports/g020/ordinary_cross_refinement_20261019_dx00625_dt125_r1 taskset -c 6 bash -c \"ulimit -v 4194304; exec python3 -m pytest -q -s tests/test_g020_ordinary_spatial_refinement.py\"",
+  "contract_status": "local_contract_passed",
+  "failure": null,
+  "goal": "G-020",
+  "history_csv": "reports/g020/ordinary_cross_refinement_20261019_dx00625_dt125_r1/history.csv",
+  "parameters": {
+    "dt_s": 1.25e-06,
+    "dx_m": 0.00625,
+    "lame_Pa": 120000000.0,
+    "length_m": 0.2,
+    "mu_Pa": 80000000.0,
+    "radius_m": 0.1,
+    "rho_kg_m3": 7800.0,
+    "sampling": "2x2 midpoint per dx by dx meridional cell",
+    "steps": 1800,
+    "varied_only": "dx and corresponding particle/grid resolution"
+  },
+  "reference": {
+    "field": "q4_n32_fields.npz",
+    "field_sha256": "b366ec32debd343327538e1933573e7ce440d85a27421fcd05b5cdf32cac007a",
+    "summary": "reports/g020/ordinary_reference_fields_20261018_r1/summary.json",
+    "summary_sha256": "b9dc2ec48d62d8c1676727e4c3f3a0ac81c8fd53818d7536fb303eb62139de1b"
+  },
+  "resource": {
+    "available_start_GiB": 23.312870025634766,
+    "elapsed_s": 39.814674200024456,
+    "maxrss_kib": 2604560,
+    "processes": 1,
+    "taichi": true
+  },
+  "scientific_status": "ordinary_real_spatial_resolution_diagnostic",
+  "source_sha256": {
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188",
+    "mpm/config_mpm.py": "7375825a849759fbcdfcb6deeff1367f9c356ac575dbf28a803a410274a5cb95",
+    "run_sim.py": "8b4ee6600d6efe32944296acce30f7687e59e0ca39828879180be68586279fad"
+  },
+  "steps_completed": 1800,
+  "termination_reason": "completed_real_ordinary_substep_spatial_case",
+  "test_sha256": "bfdd88aedf4e74ac76de495c34fcc5c4bad0f0f9d10e86857c7a32746d358f42"
+}

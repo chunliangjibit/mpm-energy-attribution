@@ -1,0 +1,26 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "10",
+    "python3",
+    "-m",
+    "pytest",
+    "-q",
+    "-s",
+    "-p",
+    "no:cacheprovider",
+    "-c",
+    "/dev/null",
+    "--confcutdir=.",
+    "tests/test_g011_release_jump_audit.py"
+  ],
+  "cwd": "reproduction/core_cases/jump",
+  "environment": {
+    "G011_JUMP_OUTPUT": "reproduction/core_cases/jump/runs/replay_r2"
+  },
+  "pid": 3318525,
+  "exit_code": 0,
+  "runtime_s": 0.44543659081682563,
+  "peak_rss_kib": 137264
+}

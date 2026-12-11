@@ -1,0 +1,2 @@
+acceptance_cases,trajectories,full_saved_state_times,max_acceptance_recompute_difference,null_branch_full_window_velocity_difference,scientific_scope
+45,9,617,1.528040579452583e-16,6.406369261515605e-16,independent implementation; constructed sensitivity; not blinded or elastic validation

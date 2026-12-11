@@ -1,0 +1,200 @@
+[
+  {
+    "field": "time_s",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "8ca0453b0d47699b0431ba80f87eaef94ee9eb92930f962400d3e65ac677f5f9"
+  },
+  {
+    "field": "T_node_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "cb017bde357b1944c8fca3542a05bf78ccb82ad3d13e22d79ace346ca169492a"
+  },
+  {
+    "field": "T_reconstructed_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "9101f0f642d74db0f4fe2529d5fff4f5f94cfb1441ea00ee820e647de42da9c1"
+  },
+  {
+    "field": "U_discrete_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "d0d7aac38ad02125643ef1f2cebd8436c0c2c099921525f983e97f9e486d1119"
+  },
+  {
+    "field": "U_reconstructed_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "78818552a6a3d38dbc6896a4a720f4fdf39c25c71aa44ec350cc9f2360ec332e"
+  },
+  {
+    "field": "body_work_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "2d6264499b03a6ff6a744fbe76759157348e5f302b03209d1aa37e3b5722b9e3"
+  },
+  {
+    "field": "traction_work_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "a8f5adfcb46d1540ff1d5fb556d13e590645d8259694b7b0d840869ee46a22ae"
+  },
+  {
+    "field": "contact_work_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "7b4499c3cc6e82a9da3100028f52af7f8c1e9ee60e33010a108e401989782962"
+  },
+  {
+    "field": "internal_stress_work_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "e720b6e40eb2bfbdd0db6a705c6ea9398efb91e3fa808d6c8b00e824f7216d64"
+  },
+  {
+    "field": "physical_energy_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f0d6c5cb0a8f3a7d73f59ae9ed6c17ccc33aeae63678beda5cd69e51c1376667"
+  },
+  {
+    "field": "min_J",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f8b114bb2434abb0998e467cf7262c3b2fbcee309e709edf1d7018f9348f4b1a"
+  },
+  {
+    "field": "position",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f3b9290c41dffa421f132013bc06541c707d321aa745bb758a21f6a511ecb259"
+  },
+  {
+    "field": "velocity",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "7cd55cb8d1c00fdf3654c89e2c85c9c77ea377e3d2c01736828c4e8b6d24f316"
+  },
+  {
+    "field": "node_energy",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "e6decd16f66c19b076ac93068c22bc04bf12be0bd61f28c39ec451133a09a53e"
+  },
+  {
+    "field": "physical_energy",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "170e55012d1e3a195b2f5fe915a11eda7829e0be6510a71a0761980d2d6b9906"
+  },
+  {
+    "field": "momentum",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "2430c4fb2265f99f11b19b769fc1e95b5dca7591a6c553c468a07b623302c294"
+  },
+  {
+    "field": "axis",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "7b4499c3cc6e82a9da3100028f52af7f8c1e9ee60e33010a108e401989782962"
+  },
+  {
+    "field": "stored_work",
+    "shape": [
+      41
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "c75e87a200b88aee47795141f9edc1907b59ffa01683bb9ea65b20022af4a42a"
+  }
+]

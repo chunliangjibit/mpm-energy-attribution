@@ -1,0 +1,12 @@
+{
+  "goal": "G-020",
+  "kind": "independent host-f64 axisymmetric Q4 reference fields",
+  "reference_source_sha256": "ad8d8a716faac5b1752ee2f27eff14dca48ec75e284aaa3900ee0a0d9b74e1b3",
+  "endpoint_s": 0.00225,
+  "sample_interval_s": 5e-06,
+  "dt_s": 1.25e-07,
+  "spatial_cases": [16, 32],
+  "integrator": "f64 explicit velocity-Verlet",
+  "physical_energy": "translational kinetic plus neo-Hookean elastic",
+  "purpose": "field provenance for ordinary MPM comparison; not an MPM run"
+}

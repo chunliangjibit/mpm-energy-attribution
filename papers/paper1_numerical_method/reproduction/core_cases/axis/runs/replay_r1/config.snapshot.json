@@ -1,0 +1,23 @@
+{
+  "cells": 32,
+  "mu": 80769230769.23077,
+  "lame": 121153846153.84615,
+  "rho": 7880.0,
+  "domain": [
+    0,
+    0.25,
+    0,
+    0.25
+  ],
+  "endpoint_s": 2e-05,
+  "omega": 78539.81633974482,
+  "amplitude_z": 0.02,
+  "amplitude_r": 0.04,
+  "max_step_s": 5e-08,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "physical_energy_gate": 0.01,
+  "response_gate": 0.01,
+  "measurement": "fixed 16x16 Gauss points",
+  "physical_storage": "three-point independent reference volume quadrature"
+}

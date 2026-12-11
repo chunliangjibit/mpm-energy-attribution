@@ -1,0 +1,24 @@
+{
+ "case": {
+  "ppc": 2,
+  "offset": 0.381,
+  "basis": "quad",
+  "scheme": "apic"
+ },
+ "ns": [
+  32,
+  64,
+  128
+ ],
+ "Ns": [
+  256,
+  512,
+  1024,
+  2048,
+  4096,
+  8192
+ ],
+ "source_td1d": "runs/td1d/r3",
+ "closed_form": "Re gamma = -(kh)^2/16, Im gamma = omega dt/4 - (1-g)/(4 omega dt)",
+ "closed_form_error_scale": "g^N ((kh)^2/4 + omega dt/2 + (1-g)/(2 omega dt))"
+}

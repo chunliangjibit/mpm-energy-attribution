@@ -1,0 +1,19 @@
+{
+ "material": "copper",
+ "dx": 0.0001,
+ "length": 0.0254,
+ "radius": 0.0038,
+ "V0": 190.0,
+ "cfl": 0.1,
+ "t_end": 8e-05,
+ "tail": 0.3,
+ "rdomain": 3.0,
+ "scheme": "apic",
+ "wall": "penalty",
+ "scheme_note": "USL quadratic B-spline, mirror axis, hoop term, axis projection",
+ "constitutive": "J2, Jaumann rate, Johnson-Cook hardening and rate factor",
+ "k_wall": 2.875e+19,
+ "k_wall_note": "10 E / h_ref^2 with h_ref = 0.2 mm",
+ "nx": 334,
+ "ny": 115
+}

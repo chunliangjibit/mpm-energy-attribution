@@ -1,0 +1,5 @@
+{
+  "formula": "u=(.02Z^2,.04R^3)sin(omega*t), body=rho*u_tt-Div(P), reference Piola traction",
+  "SHA": "b5e6db2fffe8d50674f4291183ba055bb6a9106ec305b02cd2f3209dc2b8fee5",
+  "independent_strong_load_check": "complex step"
+}

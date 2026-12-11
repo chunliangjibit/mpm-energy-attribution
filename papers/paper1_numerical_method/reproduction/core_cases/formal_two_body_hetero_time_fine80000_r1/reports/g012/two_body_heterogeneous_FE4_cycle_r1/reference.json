@@ -1,0 +1,5 @@
+{
+  "role": "independent Q4 material-space DOP853 integration",
+  "source": "tests/test_axisymmetric_elastic_reference.py",
+  "source_sha256": "85ac8a71d68b0bfb0884a4a97fbbfbcad240b6f5cdcd8ee394177691199fa7ef"
+}

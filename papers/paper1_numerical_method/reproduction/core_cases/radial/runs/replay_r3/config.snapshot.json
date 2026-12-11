@@ -1,0 +1,14 @@
+{
+  "dx": 0.0625,
+  "particles": 512,
+  "material_cells": 128,
+  "dt_s": 2.5e-07,
+  "steps": 1974,
+  "endpoint_s": 0.0004935,
+  "nu": 0.3,
+  "Gauss_order": 4,
+  "position_gate": 0.01,
+  "velocity_gate": 0.01,
+  "physical_energy_gate": 0.01,
+  "reference_sensitivity_gate": 0.001
+}

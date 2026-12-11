@@ -1,0 +1,18 @@
+{
+  "case": "complete_material_two_body_annular",
+  "cells": 4,
+  "dx_m": 0.0625,
+  "dt_s": 2.5e-07,
+  "steps": 20000,
+  "wall_z_m": null,
+  "contact_stiffness_N_per_m3": 1000000000.0,
+  "initial_face_gap_m": 5e-05,
+  "initial_body_speeds_mps": [
+    1.0,
+    -1.0
+  ],
+  "rho": 7880.0,
+  "E": 210000000000.0,
+  "poisson": 0.3,
+  "precision": "f64"
+}

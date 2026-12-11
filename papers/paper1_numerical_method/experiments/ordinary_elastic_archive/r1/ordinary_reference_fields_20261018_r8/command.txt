@@ -1,0 +1,1 @@
+G020_REFERENCE_FIELDS_OUTPUT=reports/g020/ordinary_reference_fields_20261018_r8 G020_REFERENCE_FIELDS_END_S=2.25e-3 ./scripts/run_swarm.sh python -m pytest -q tests/test_g020_reference_field_snapshots.py::test_g020_rebuild_frozen_reference_fields

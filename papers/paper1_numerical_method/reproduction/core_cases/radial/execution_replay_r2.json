@@ -1,0 +1,40 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "10",
+    "python3",
+    "-m",
+    "pytest",
+    "-q",
+    "-s",
+    "-p",
+    "no:cacheprovider",
+    "-c",
+    "/dev/null",
+    "--confcutdir=.",
+    "tests/test_g011_material_substep.py"
+  ],
+  "cwd": "reproduction/core_cases/radial",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE",
+    "MKL_DYNAMIC": "FALSE",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "G011_MATERIAL_SUBSTEP_END": "0.0004935",
+    "G011_MATERIAL_SUBSTEP_DT": "0.00000025",
+    "G011_MATERIAL_SUBSTEP_OUTPUT": "reproduction/core_cases/radial/runs/replay_r1"
+  },
+  "output": "reproduction/core_cases/radial/runs/replay_r1",
+  "cpu": 10,
+  "started_at": "2026-10-09T13:01:47+0800",
+  "pid": 3317279,
+  "exit_code": 2,
+  "runtime_s": 4.719333548098803,
+  "peak_rss_kib": 554888,
+  "finished_at": "2026-10-09T13:01:52+0800"
+}

@@ -1,0 +1,33 @@
+{
+ "termination": "completed",
+ "checks": {
+  "n_particles_r_lt_half_h": 4,
+  "identity_noproj": 1.3927359489203326e-15,
+  "L_axis_noproj": 0.0,
+  "L_s_noproj": 0.005604978925077037,
+  "L_f_noproj": 0.0008722476163551785,
+  "W_noproj": 0.0008803814576075332,
+  "n_mirror_entries": 12,
+  "identity_proj": 1.345307572369892e-15,
+  "L_axis_proj": 0.0002468759321754226,
+  "L_s_proj": 0.005604978925077037,
+  "L_f_proj": 0.0008311072162837663,
+  "W_proj": 0.0008803814576075332,
+  "hoop_on_axis": 0.0,
+  "hoop_work": 0.0,
+  "mirror_parity_mass": 1.704101992636064e-16,
+  "mirror_parity_momentum": 1.130405690927447e-16,
+  "axis_radial_velocity_before_projection": 0.18515756739606704,
+  "rigid": 6.4896005236292346e-15,
+  "limits": {
+   "identity_noproj": 1e-12,
+   "identity_proj": 1e-12,
+   "hoop_on_axis": 1e-300,
+   "hoop_work": 1e-12,
+   "mirror_parity_mass": 1e-12,
+   "mirror_parity_momentum": 1e-12,
+   "rigid": 1e-12
+  },
+  "passed": true
+ }
+}
