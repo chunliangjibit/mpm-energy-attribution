@@ -1,0 +1,1 @@
+G020_REFERENCE_DIR=reports/g020/ordinary_reference_fields_20261018_r8 G020_REFERENCE_CONFIG=reports/g020/ordinary_reference_fields_20261018_r8/config.json G020_RESPONSE_OUTPUT=reports/g020/ordinary_mpm_response_20261018_r10 ./scripts/run_swarm.sh python -m pytest -q tests/test_g020_ordinary_mpm_response.py::test_g020_ordinary_mpm_free_response

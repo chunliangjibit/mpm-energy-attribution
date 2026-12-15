@@ -1,0 +1,18 @@
+{
+  "executable": "python3",
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "numpy": "2.2.6",
+  "platform": "Linux-6.6.84-amd64-desktop-hwe-x86_64-with-glibc2.38",
+  "N": 2,
+  "T": 1,
+  "memory_budget_MiB": 512,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE",
+    "MKL_DYNAMIC": "FALSE"
+  }
+}

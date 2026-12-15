@@ -1,0 +1,5 @@
+comparison,start_s,endpoint_s,identical_fields,identical_history_rows,history_bytes_identical,checkpoint_arrays_identical,same_machine_only,runtime_s,peak_rss_KiB,source
+resume_level2_pilot_audit_r1,5.9999999999999995e-05,6.5e-05,115,651,True,True,True,36.20559305511415,682844,reports/g016/resume_level2_pilot_audit_r1
+resume_level2_peak_full_audit_r1,0.0024406,0.005,115,50001,True,True,True,2538.3939569070935,1082772,reports/g016/resume_level2_peak_full_audit_r1
+resume_level2_unload_full_audit_r1,0.0034999999999999996,0.005,115,50001,True,True,True,1491.5430457079783,1099108,reports/g016/resume_level2_unload_full_audit_r1
+resume_level4_sparse_full_audit_r1,0.0034999999999999996,0.005,115,100001,True,True,True,5824.249866772909,1605232,reports/g016/resume_level4_sparse_full_audit_r1

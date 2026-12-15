@@ -1,0 +1,383 @@
+{
+  "schema_version": "mpm.v1",
+  "project": {
+    "name": "AllSteel_Impact_Design",
+    "description": "Generic penetrator geometry balancing, auditable axisymmetric MPM, and robust multi-objective design.",
+    "status": "stage2_doe_ready_stage3_hold",
+    "units": "SI with geometry thicknesses in mm"
+  },
+  "geometry": {
+    "diameter_m": [
+      0.62,
+      0.68
+    ],
+    "total_length_m": [
+      4.5,
+      4.8
+    ],
+    "head_length_m": [
+      0.72,
+      1.12
+    ],
+    "crh": [
+      2.0,
+      6.0
+    ],
+    "thickness_mm": {
+      "front": [
+        70.0,
+        82.0
+      ],
+      "mid": [
+        60.0,
+        72.0
+      ],
+      "aft": [
+        50.0,
+        62.0
+      ]
+    },
+    "transition_distance_m": {
+      "front": [
+        2.85,
+        3.45
+      ],
+      "mid": [
+        2.1665,
+        2.3665
+      ],
+      "aft": [
+        1.1335,
+        1.3335
+      ]
+    },
+    "accessory_mass_kg": {
+      "cover": [
+        160.0,
+        340.0
+      ],
+      "bulkhead_1": [
+        60.0,
+        140.0
+      ],
+      "bulkhead_2": [
+        60.0,
+        140.0
+      ]
+    },
+    "constraints": {
+      "total_mass_kg": [
+        6500.0,
+        8500.0
+      ],
+      "cg_x_mm": [
+        1900.0,
+        2600.0
+      ],
+      "payload_front_web_min_mm": 80.0,
+      "inertia_relative_tolerance": 0.15,
+      "max_length_m": 4.8
+    },
+    "baseline": {
+      "crh": 4.0,
+      "D": 0.65,
+      "L_total": 4.65,
+      "L_head": 0.9,
+      "t_front_mm": 76.0,
+      "t_mid_mm": 66.0,
+      "t_aft_mm": 56.0,
+      "d_trans_front": 3.1,
+      "d_trans_mid": 2.2665,
+      "d_trans_aft": 1.2335,
+      "M_cover": 220.0,
+      "M_b1": 90.0,
+      "M_b2": 80.0
+    }
+  },
+  "materials": {
+    "projectile_steel": {
+      "density_kg_m3": 7880.0,
+      "youngs_modulus_GPa": 210.0,
+      "poissons_ratio": 0.3,
+      "jc_A_MPa": 1762.0,
+      "jc_B_MPa": 797.41,
+      "jc_n": 0.4615,
+      "jc_C": 0.01,
+      "jc_m": 0.88,
+      "melt_temp_K": 1752.15,
+      "mg_C0_m_s": 4570.0,
+      "mg_S1": 1.49,
+      "mg_gamma0": 2.0,
+      "mg_a": 0.5,
+      "pressure_cap_GPa": 50.0,
+      "eos": "mie_gruneisen",
+      "failure": {
+        "erosion_epsp": 2.0
+      },
+      "provenance": {
+        "status": "legacy_unverified",
+        "source": "calibration calibrated working point"
+      },
+      "uncertainty": {
+        "jc_strength_scale": [
+          0.9,
+          1.1
+        ],
+        "erosion_epsp": [
+          1.6,
+          2.4
+        ]
+      }
+    },
+    "target_concrete_hjc": {
+      "density_kg_m3": 2440.0,
+      "youngs_modulus_GPa": 32.3,
+      "poissons_ratio": 0.2,
+      "compressive_strength_MPa": 60.0,
+      "pressure_cap_GPa": 20.0,
+      "hjc": {
+        "A": 0.79,
+        "B": 1.0,
+        "n": 0.61,
+        "C": 0.007,
+        "Smax": 3.5,
+        "T_MPa": 4.0,
+        "D1": 0.04,
+        "D2": 1.0,
+        "Pcrush_MPa": 16.0,
+        "Plock_MPa": 800.0,
+        "mulock": 0.1,
+        "K1_GPa": 85.0,
+        "K2_GPa": -171.0,
+        "K3_GPa": 208.0
+      },
+      "provenance": {
+        "status": "legacy_unverified",
+        "source": "calibration HJC working point"
+      },
+      "uncertainty": {
+        "compressive_strength_scale": [
+          0.9,
+          1.1
+        ],
+        "hjc_B": [
+          0.85,
+          1.15
+        ],
+        "hjc_Smax": [
+          3.0,
+          4.0
+        ],
+        "hjc_T_MPa": [
+          3.0,
+          5.0
+        ]
+      }
+    }
+  },
+  "joint": {
+    "thread_neck_diameter_mm": 424.0,
+    "thread_insertion_length_mm": 270.0,
+    "stress_concentration_factor_kt": 2.5,
+    "payload_front_web_min_mm": 80.0
+  },
+  "scenarios": [
+    {
+      "id": "v_low_c60",
+      "impact_velocity_m_s": 450.0,
+      "target_strength_MPa": 60.0,
+      "scale_factor": 1.0
+    },
+    {
+      "id": "v_mid_c60",
+      "impact_velocity_m_s": 475.0,
+      "target_strength_MPa": 60.0,
+      "scale_factor": 1.0
+    },
+    {
+      "id": "v_high_c60",
+      "impact_velocity_m_s": 500.0,
+      "target_strength_MPa": 60.0,
+      "scale_factor": 1.0
+    },
+    {
+      "id": "v_mid_c40",
+      "impact_velocity_m_s": 475.0,
+      "target_strength_MPa": 40.0,
+      "scale_factor": 1.0
+    },
+    {
+      "id": "v_mid_c80",
+      "impact_velocity_m_s": 475.0,
+      "target_strength_MPa": 80.0,
+      "scale_factor": 1.0
+    },
+    {
+      "id": "v_mid_c60_s090",
+      "impact_velocity_m_s": 475.0,
+      "target_strength_MPa": 60.0,
+      "scale_factor": 0.9
+    },
+    {
+      "id": "v_mid_c60_s110",
+      "impact_velocity_m_s": 475.0,
+      "target_strength_MPa": 60.0,
+      "scale_factor": 1.1
+    }
+  ],
+  "solver": {
+    "config_json_path": "config.json",
+    "domain_x_m": 25.0,
+    "domain_y_buffer_m": 1.5,
+    "target_radius_m": 2.65,
+    "target_start_x_m": 6.0,
+    "target_thickness_m": 10.0,
+    "dx_m": 0.015,
+    "ppc": 4,
+    "max_particles": 3000000,
+    "max_time_s": 0.2,
+    "cfl_factor": 0.15,
+    "contact_mu": 0.0,
+    "contact_zeta": 0.0,
+    "eta_K": 0.0,
+    "abv_c1": 0.03,
+    "abv_c2": 0.75,
+    "hjc_p_limit_GPa": 15.0,
+    "hjc_eint_beta": 0.5,
+    "jc_erosion_epsp": 2.0,
+    "residual_dop_threshold_m": 10.2,
+    "residual_window_ms": 2.0,
+    "stall_velocity_tol_m_s": 1.0,
+    "stall_check_interval_ms": 1.0,
+    "stall_confirmation_ms": 4.0,
+    "output_frame_dt_ms": 1.0,
+    "output_frame_mode": "projectile",
+    "enable_axis_projection": true,
+    "validation": {
+      "interface_smoke_run_ids": [
+        "smoke",
+        "smoke_config_check",
+        "smoke_corrected",
+        "smoke_fine_init"
+      ],
+      "convergence_dx_m": [
+        0.03,
+        0.02,
+        0.015
+      ],
+      "convergence_cfl_factor": [
+        0.15,
+        0.1,
+        0.075
+      ],
+      "boundary_buffer_scale": [
+        0.8,
+        1.0,
+        1.2
+      ],
+      "contact_mu": [
+        0.0,
+        0.075,
+        0.15
+      ],
+      "contact_zeta": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "max_relative_response_change": 0.08,
+      "max_energy_closure_error_pct": 10.0,
+      "max_interface_numeric_pct": 5.0,
+      "max_interface_init_inertia_relative_error": 0.2
+    },
+    "execution": {
+      "pilot_dx_m": 0.06,
+      "pilot_max_time_s": 0.005,
+      "pilot_min_completed_steps": 500,
+      "formal_requires_measured_pilot": true,
+      "single_workstation_max_planned_gpu_hours": 720.0,
+      "single_workstation_max_output_gb": 500.0
+    }
+  },
+  "optimization": {
+    "objectives": [
+      "v_res",
+      "damage_index",
+      "structural_mass_kg"
+    ],
+    "minimize": [
+      false,
+      true,
+      true
+    ],
+    "design_variables": [
+      "crh",
+      "D",
+      "L_total",
+      "L_head",
+      "t_front_mm",
+      "t_mid_mm",
+      "t_aft_mm",
+      "d_trans_front"
+    ],
+    "balance_variables": [
+      "M_cover",
+      "M_b1",
+      "M_b2"
+    ],
+    "constraint_ablations": [
+      "none",
+      "mass",
+      "mass_cg",
+      "mass_cg_inertia"
+    ],
+    "fidelity_levels": [
+      "L0_coarse_axisymmetric_mpm",
+      "L1_axisymmetric_mpm",
+      "L2_refined_axisymmetric_mpm"
+    ],
+    "fidelity_settings": {
+      "L0_coarse_axisymmetric_mpm": {
+        "dx_m": 0.03,
+        "cfl_factor": 0.15
+      },
+      "L1_axisymmetric_mpm": {
+        "dx_m": 0.015,
+        "cfl_factor": 0.15
+      },
+      "L2_refined_axisymmetric_mpm": {
+        "dx_m": 0.01,
+        "cfl_factor": 0.075
+      }
+    },
+    "surrogate_gate": {
+      "min_independent_designs": 30,
+      "min_designs_per_feature": 4.0,
+      "max_nrmse": 0.25
+    },
+    "active_sample_kinds": [
+      "baseline",
+      "doe",
+      "candidate"
+    ]
+  },
+  "output_contract": {
+    "schema_version": "mpm.v1",
+    "required_files": [
+      "summary.json",
+      "history.csv"
+    ],
+    "optional_files": [
+      "frame_*.npz",
+      "response_metrics.json"
+    ],
+    "termination_values": [
+      "penetration",
+      "stall",
+      "divergence",
+      "numerical_trap",
+      "timeout",
+      "timeout_after_exit"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+label,original,replay,maximum_saved_state_difference,elapsed_s,peak_rss_kib,source_identity
+same,reports/g012/two_body_FE4_cycle_r2,papers/paper1_numerical_method/reproduction/two_body_reference/runs/same_r1,0.0,141.08281087875366,101192,new; historical SHA not replaced
+heterogeneous,reports/g012/two_body_heterogeneous_FE4_cycle_r1,papers/paper1_numerical_method/reproduction/two_body_reference/runs/heterogeneous_r1,0.0,141.47990131378174,100904,new; historical SHA not replaced

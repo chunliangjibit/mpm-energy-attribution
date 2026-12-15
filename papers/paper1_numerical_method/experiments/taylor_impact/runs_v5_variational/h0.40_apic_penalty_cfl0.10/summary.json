@@ -1,0 +1,55 @@
+{
+ "status": "completed",
+ "material": "copper",
+ "dx": 0.0004,
+ "dt": 9.472895170493187e-09,
+ "nsteps": 8445,
+ "t_end": 7.999859971481496e-05,
+ "n_particles": 2520,
+ "wall_time_s": 163.1803503036499,
+ "scheme": "apic",
+ "wall": "penalty",
+ "peak_rss_mib": 38.71484375,
+ "geometry": {
+  "length": 0.0254,
+  "radius": 0.0038
+ },
+ "initial_K": 185.93686643407153,
+ "final": {
+  "K": 0.2219659595110391,
+  "U": 0.07428528331093275,
+  "U_elastic": 0.07428528331093275,
+  "U_wall": 0.0,
+  "Wp": 176.76740512461535,
+  "Ka": 0.00041637668323382025,
+  "ep_max": 1.9251596384710412,
+  "length": 0.016637295106647933,
+  "diameter": 0.01295685707784362,
+  "bulge": 0.008983669493320036,
+  "radius_max": 0.00647842853892181,
+  "axial_momentum": 0.06286623881459488,
+  "Wp_trapezoid": 185.4921037171264
+ },
+ "experiment": {
+  "length": 0.0162,
+  "diameter": 0.0135,
+  "bulge": 0.0101
+ },
+ "mean_error": 0.059251369029651814,
+ "cumulative": {
+  "L_s": 4.10718627837382,
+  "L_f": 4.355759348397939,
+  "L_axis": 0.0006069486310343264,
+  "L_wall": 0.0
+ },
+ "transfer_signed": false,
+ "dK_tr_cumulative": 0.0,
+ "k_wall": 7.1875e+18,
+ "flip_beta": null,
+ "kinetic_identity_worst": 1.0000000000000013,
+ "kinetic_identity_worst_loaded": 7.178829712332022e-12,
+ "vmax": 249.36263447006664,
+ "cp": 4222.573910096114,
+ "net_residual_J": -0.40924111454816625,
+ "net_residual_frac": -0.002200968115665608
+}

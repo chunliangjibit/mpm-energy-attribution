@@ -1,0 +1,1 @@
+./scripts/run_swarm.sh python papers/paper1_numerical_method/run_transfer_audit.py --experiment elastic --run-id r1

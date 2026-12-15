@@ -1,0 +1,122 @@
+{
+  "available_memory_start_GiB": 24.86740493774414,
+  "axial_momentum_change_kg_m_s": 7.00115082553042e-18,
+  "classification": "diagnostic_only",
+  "command": "G020_REFERENCE_DIR=reports/g020/ordinary_reference_fields_20261018_r8 G020_REFERENCE_CONFIG=reports/g020/ordinary_reference_fields_20261018_r8/config.json G020_RESPONSE_OUTPUT=reports/g020/ordinary_mpm_response_20261018_r10 ./scripts/run_swarm.sh python -m pytest -q tests/test_g020_ordinary_mpm_response.py::test_g020_ordinary_mpm_free_response",
+  "configuration_snapshot": "reports/g020/ordinary_mpm_response_20261018_r10/config_snapshot.json",
+  "contract_status": "local_contract_passed",
+  "endpoint_s": 0.0022500000000000003,
+  "environment": {
+    "arch": "cpu",
+    "default_fp": "f64",
+    "platform": "Linux-6.6.84-amd64-desktop-hwe-x86_64-with-glibc2.38",
+    "python": "3.10.20",
+    "taichi": [
+      1,
+      7,
+      4
+    ],
+    "threads": 1
+  },
+  "failure": null,
+  "final_apic_auxiliary_J": 1.1038619137129427e-06,
+  "final_axial_momentum_kg_m_s": 1.56396163381034e-17,
+  "final_elastic_energy_J": 4.1677817215554316e-05,
+  "final_internal_proxy_J": 4.1677813925231664e-05,
+  "final_physical_energy_J": 0.00010405303663579517,
+  "final_translational_kinetic_J": 6.237521942024086e-05,
+  "goal": "G-020",
+  "history_csv": "reports/g020/ordinary_mpm_response_20261018_r10/history.csv",
+  "initial_axial_momentum_kg_m_s": 8.638465512572982e-18,
+  "initial_physical_energy_J": 0.00020574761487912222,
+  "initial_reference_projection": {
+    "n16": {
+      "displacement_m": {
+        "axial_l2": 0.0,
+        "radial_l2": 0.0,
+        "vector_l2": 0.0
+      },
+      "velocity_m_s": {
+        "axial_l2": 2.288899341003057e-05,
+        "radial_l2": 9.019212351482028e-06,
+        "vector_l2": 2.4601874131162226e-05
+      }
+    },
+    "n32": {
+      "displacement_m": {
+        "axial_l2": 0.0,
+        "radial_l2": 0.0,
+        "vector_l2": 0.0
+      },
+      "velocity_m_s": {
+        "axial_l2": 7.074606995122502e-06,
+        "radial_l2": 3.0084172689877965e-06,
+        "vector_l2": 7.687693971522293e-06
+      }
+    }
+  },
+  "mass_kg": 49.00884539600079,
+  "parameters": {
+    "boundary": "zero traction; solver axis regularity; no applied load",
+    "dt_s": 2.5e-06,
+    "dx_m": 0.0125,
+    "lame_Pa": 120000000.0,
+    "length_m": 0.2,
+    "mu_Pa": 80000000.0,
+    "particle_count": 512,
+    "radius_m": 0.1,
+    "rho_kg_m3": 7800.0,
+    "sampling": "16x8 meridional cells; 2x2 midpoints/cell",
+    "steps": 900
+  },
+  "physical_energy_change_J": -0.00010169457824332705,
+  "physical_energy_relative_change": -0.49426856444033695,
+  "reference": {
+    "comparison": "V0-weighted L2 at particle initial material coordinates; n16/n32 difference is an uncertainty estimate, not a rigorous bound",
+    "config_path": "reports/g020/ordinary_reference_fields_20261018_r8/config.json",
+    "config_sha256": "6e7b73a4b3e534de3b31504fa4c95bfe1d7ceca98b5a30b1ed14ad4fdca9ff6f",
+    "endpoint_s": 0.00225,
+    "field_files": {
+      "n16": {
+        "path": "reports/g020/ordinary_reference_fields_20261018_r8/q4_n16_fields.npz",
+        "sha256": "15658fa8ae4aa6cdef83190eb2e1a85906e0fb6d4e6dbb192676eef67e8fce40"
+      },
+      "n32": {
+        "path": "reports/g020/ordinary_reference_fields_20261018_r8/q4_n32_fields.npz",
+        "sha256": "b366ec32debd343327538e1933573e7ce440d85a27421fcd05b5cdf32cac007a"
+      }
+    },
+    "field_test_path": "tests/test_g020_axisymmetric_free_reference.py",
+    "field_test_sha256": "d623c48e9edf72896c6d794b191696a2fdb0e656b50dd77ca0b4c1d302e3207a",
+    "kind": "independent host-f64 axisymmetric Q4 velocity-Verlet fields",
+    "source_test_path": "tests/test_g020_axisymmetric_free_reference.py",
+    "source_test_sha256": "ad8d8a716faac5b1752ee2f27eff14dca48ec75e284aaa3900ee0a0d9b74e1b3",
+    "summary_path": "reports/g020/ordinary_reference_fields_20261018_r8/summary.json",
+    "summary_sha256": "a79a421c610bd3e747d555e1758b942c1e9e0cb0ae23504a559c3d8995cb7386"
+  },
+  "reference_comparison": "See history.csv; errors are V0-weighted material-point field norms; Q4 cross-resolution spread is an uncertainty estimate.",
+  "resource": {
+    "elapsed_s": 34.328687452245504,
+    "maxrss_kib": 652200
+  },
+  "scientific_status": "diagnostic_only",
+  "source_sha256": {
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188",
+    "mpm/config_mpm.py": "7375825a849759fbcdfcb6deeff1367f9c356ac575dbf28a803a410274a5cb95",
+    "run_sim.py": "8b4ee6600d6efe32944296acce30f7687e59e0ca39828879180be68586279fad",
+    "tests/test_g020_axisymmetric_free_reference.py": "ad8d8a716faac5b1752ee2f27eff14dca48ec75e284aaa3900ee0a0d9b74e1b3"
+  },
+  "steps_completed": 900,
+  "substep_cost_s": {
+    "combined_step_and_observation_total": 28.44117650249973,
+    "mean": 0.03068396938033402,
+    "median": 0.003521830542013049,
+    "next_p2g_observation_mean": 0.0009173378446656797,
+    "next_p2g_observation_total": 0.8256040601991117,
+    "p95": 0.0038857291219756003,
+    "total": 27.615572442300618
+  },
+  "support_violations": 0,
+  "termination_reason": "completed_900_real_substeps",
+  "test_sha256": "623c3b73b724765480b6977c4dda3addfd8999e2879b848b2899e2b0f918a09f"
+}

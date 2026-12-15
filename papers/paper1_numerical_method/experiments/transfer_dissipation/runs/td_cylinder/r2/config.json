@@ -1,0 +1,115 @@
+{
+  "group": "full",
+  "cases": [
+    [
+      0.003125,
+      6.25e-07,
+      false
+    ],
+    [
+      0.003125,
+      1.25e-06,
+      false
+    ],
+    [
+      0.00625,
+      6.25e-07,
+      false
+    ],
+    [
+      0.003125,
+      2.5e-06,
+      false
+    ],
+    [
+      0.00625,
+      1.25e-06,
+      false
+    ],
+    [
+      0.003125,
+      5e-06,
+      false
+    ],
+    [
+      0.0125,
+      6.25e-07,
+      false
+    ],
+    [
+      0.00625,
+      2.5e-06,
+      false
+    ],
+    [
+      0.0125,
+      6.25e-07,
+      true
+    ],
+    [
+      0.0125,
+      1.25e-06,
+      false
+    ],
+    [
+      0.00625,
+      5e-06,
+      false
+    ],
+    [
+      0.0125,
+      1.25e-06,
+      true
+    ],
+    [
+      0.025,
+      6.25e-07,
+      false
+    ],
+    [
+      0.0125,
+      2.5e-06,
+      false
+    ],
+    [
+      0.0125,
+      2.5e-06,
+      true
+    ],
+    [
+      0.025,
+      1.25e-06,
+      false
+    ],
+    [
+      0.0125,
+      5e-06,
+      false
+    ],
+    [
+      0.0125,
+      5e-06,
+      true
+    ],
+    [
+      0.025,
+      2.5e-06,
+      false
+    ],
+    [
+      0.025,
+      5e-06,
+      false
+    ]
+  ],
+  "R": 0.1,
+  "L": 0.2,
+  "rho": 7800.0,
+  "mu": 80000000.0,
+  "lame": 120000000.0,
+  "t_end": 0.00225,
+  "amp": 0.005,
+  "ppc": "2x2 midpoint",
+  "scheme": "USL APIC quad, MLS stress, axis projection on",
+  "reference": "experiments/ordinary_elastic_archive/r1/ordinary_reference_fields_20261018_r8/q4_n32_fields.npz"
+}

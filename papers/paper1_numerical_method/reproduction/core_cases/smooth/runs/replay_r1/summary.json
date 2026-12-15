@@ -1,0 +1,171 @@
+{
+  "classification": "local_contract_passed",
+  "metrics": [
+    {
+      "setting": "n16_dt0.00025",
+      "cells": 16,
+      "dt_s": 0.00025,
+      "steps": 8000,
+      "dofs": 34,
+      "maxima": {
+        "position": 0.007122156520388781,
+        "velocity": 0.0063001425252893,
+        "node_energy": 7.096700448927893e-13,
+        "physical_energy": 0.0054278868917428565,
+        "momentum": 1.917303121823366e-13,
+        "time_v": 1.7387588863252747e-07,
+        "kinetic_identity": 5.168336627314375e-16
+      },
+      "checks": {
+        "response": true,
+        "physical_energy": true,
+        "node_energy": true,
+        "momentum": true,
+        "geometry": true,
+        "phase": true,
+        "measure_identity": true
+      },
+      "frequency_error": -0.0016056069643745063,
+      "min_F": 0.9900481528766596,
+      "initial_physical_energy_error": 0.0054278868917428565,
+      "runtime_s": 2.2884057969786227
+    },
+    {
+      "setting": "n32_dt0.00025",
+      "cells": 32,
+      "dt_s": 0.00025,
+      "steps": 8000,
+      "dofs": 66,
+      "maxima": {
+        "position": 0.0017835287365778423,
+        "velocity": 0.0015775526665898509,
+        "node_energy": 8.144150005396938e-13,
+        "physical_energy": 0.0013602467027692218,
+        "momentum": 2.1376130032724205e-13,
+        "time_v": 1.7471600243520817e-07,
+        "kinetic_identity": 6.417799952580914e-16
+      },
+      "checks": {
+        "response": true,
+        "physical_energy": true,
+        "node_energy": true,
+        "momentum": true,
+        "geometry": true,
+        "phase": true,
+        "measure_identity": true
+      },
+      "frequency_error": -0.0004015468503156816,
+      "min_F": 0.9900120455567769,
+      "initial_physical_energy_error": 0.0013602467027692218,
+      "runtime_s": 2.6109148007817566
+    },
+    {
+      "setting": "n64_dt0.00025",
+      "cells": 64,
+      "dt_s": 0.00025,
+      "steps": 8000,
+      "dofs": 130,
+      "maxima": {
+        "position": 0.0004462285012810185,
+        "velocity": 0.0003954536165321763,
+        "node_energy": 1.6891272617313888e-12,
+        "physical_energy": 0.0003402666087085584,
+        "momentum": 4.4699487167232377e-13,
+        "time_v": 1.7492672643485504e-07,
+        "kinetic_identity": 9.309847694232414e-16
+      },
+      "checks": {
+        "response": true,
+        "physical_energy": true,
+        "node_energy": true,
+        "momentum": true,
+        "geometry": true,
+        "phase": true,
+        "measure_identity": true
+      },
+      "frequency_error": -0.0001003957838251468,
+      "min_F": 0.9900030119374743,
+      "initial_physical_energy_error": 0.0003402666087085584,
+      "runtime_s": 3.4663026239722967
+    },
+    {
+      "setting": "n64_dt0.0005",
+      "cells": 64,
+      "dt_s": 0.0005,
+      "steps": 4000,
+      "dofs": 130,
+      "maxima": {
+        "position": 0.0004469133715174406,
+        "velocity": 0.0003959446683921584,
+        "node_energy": 3.4800133290583453e-13,
+        "physical_energy": 0.0003402666087085584,
+        "momentum": 9.410874857174178e-14,
+        "time_v": 6.997064323205589e-07,
+        "kinetic_identity": 9.425933380197483e-16
+      },
+      "checks": {
+        "response": true,
+        "physical_energy": true,
+        "node_energy": true,
+        "momentum": true,
+        "geometry": true,
+        "phase": true,
+        "measure_identity": true
+      },
+      "frequency_error": -0.0001003957838251468,
+      "min_F": 0.9900030119378589,
+      "initial_physical_energy_error": 0.0003402666087085584,
+      "runtime_s": 1.7541772392578423
+    },
+    {
+      "setting": "n64_dt0.001",
+      "cells": 64,
+      "dt_s": 0.001,
+      "steps": 2000,
+      "dofs": 130,
+      "maxima": {
+        "position": 0.00044965284864786437,
+        "velocity": 0.00039791011302259683,
+        "node_energy": 6.224974337787534e-14,
+        "physical_energy": 0.0003402666087085584,
+        "momentum": 1.6263032587282567e-14,
+        "time_v": 2.7988231340181198e-06,
+        "kinetic_identity": 8.844383349541559e-16
+      },
+      "checks": {
+        "response": true,
+        "physical_energy": true,
+        "node_energy": true,
+        "momentum": true,
+        "geometry": true,
+        "phase": true,
+        "measure_identity": true
+      },
+      "frequency_error": -0.0001003957838251468,
+      "min_F": 0.9900030119393934,
+      "initial_physical_energy_error": 0.0003402666087085584,
+      "runtime_s": 0.8754903320223093
+    }
+  ],
+  "temporal_error_declines": true,
+  "physical_energy_definition": "Exact integral of reconstructed P1 velocity plus geometric elastic",
+  "source_sha256": {
+    "tests/test_g011_staggered_wave.py": "76a4abd5255f96663ad54d711b2cfe781d5f912c58e97c969dd198dad455e6d1",
+    "tests/test_g011_p1_material.py": "2053edcd484c57b3af966fe9f205f64e65e336592dc8fb660bf8c26fca583265",
+    "reports/g011/staggered_wave_full_period_spec.md": "4dcdf50d7b0f12cb141b98613828695ba3dbbe2b73868474548cab6cd55eb07b",
+    "reports/g011/staggered_material_spec.md": "410b44ab662e9c9f87efb38e4f058ca1449ae1a8b523a4846359cc4464611b29",
+    "run_sim.py": "68e612287c689971443f8b2be18637418d4089a6e5608b1fd3b307d7069a5b06",
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188"
+  },
+  "N": 1,
+  "T": 1,
+  "runtime_s": 10.997275522910058,
+  "peak_rss_kb": 146256,
+  "termination": "completed_actual_two_body_five_settings",
+  "production_gate": "HOLD",
+  "endpoint_s": 2.0,
+  "smooth_wave_periods": 1.0,
+  "downstream_allowed": false,
+  "reference": "Independent analytic Neumann cosine waves and uniform translations, physically uncoupled bodies",
+  "state_sha256": "2e8237231feb61050a5681fd2f6718b43d620d0a28ba55851837c4621a0fea9f"
+}

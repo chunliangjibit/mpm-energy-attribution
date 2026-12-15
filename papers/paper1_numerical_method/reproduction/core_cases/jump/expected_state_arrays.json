@@ -1,0 +1,57 @@
+[
+  {
+    "field": "points",
+    "shape": [
+      8
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "2b346abe22951287b1e850718c0f2a265af9c504fc74f7208dbf4837785bdba6"
+  },
+  {
+    "field": "initial_a",
+    "shape": [
+      514
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "aa97986dd2b91bc33ca2809b41eb6743daea5ac53d7d328768bb99d03d7c250c"
+  },
+  {
+    "field": "velocity_at_jump",
+    "shape": [
+      8
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "390886a694cf13728ad1cd95bbc1dcdd7e613974b15c06303448bddba10dd03d"
+  },
+  {
+    "field": "reference_before",
+    "shape": [
+      8
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b"
+  },
+  {
+    "field": "reference_after",
+    "shape": [
+      8
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "ca13e7616f37b42170f9ace3e628080b1206ed263257642613e438115ff50b54"
+  }
+]

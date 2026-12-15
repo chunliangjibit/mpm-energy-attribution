@@ -1,0 +1,1 @@
+ulimit -v 4194304; python -m pytest -q tests/test_g020_ordinary_spatial_refinement.py

@@ -1,0 +1,39 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "12",
+    "python3",
+    "-m",
+    "pytest",
+    "-q",
+    "-s",
+    "-p",
+    "no:cacheprovider",
+    "-c",
+    "/dev/null",
+    "--confcutdir=.",
+    "tests/test_g011_corner_axis_mms.py"
+  ],
+  "cwd": "reproduction/core_cases/axis",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE",
+    "MKL_DYNAMIC": "FALSE",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "G011_CORNER_AXIS_CELLS": "32",
+    "G011_CORNER_AXIS_OUTPUT": "reproduction/core_cases/axis/runs/replay_r1"
+  },
+  "output": "reproduction/core_cases/axis/runs/replay_r1",
+  "cpu": 12,
+  "started_at": "2026-10-09T13:06:50+0800",
+  "pid": 3319901,
+  "exit_code": 0,
+  "runtime_s": 182.1824119738303,
+  "peak_rss_kib": 230340,
+  "finished_at": "2026-10-09T13:09:52+0800"
+}

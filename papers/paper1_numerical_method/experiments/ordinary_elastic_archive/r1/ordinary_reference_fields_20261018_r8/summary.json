@@ -1,0 +1,71 @@
+{
+  "available_memory_start_GiB": 24.86872100830078,
+  "classification": "diagnostic_only",
+  "environment": {
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "numpy": "2.2.6",
+    "python": "3.10.20",
+    "threads": 1
+  },
+  "field_files": {
+    "16": "q4_n16_fields.npz",
+    "32": "q4_n32_fields.npz"
+  },
+  "goal": "G-020",
+  "parameters": {
+    "dt_s": 1.25e-07,
+    "endpoint_s": 0.00225,
+    "integrator": "f64 explicit velocity-Verlet",
+    "n_cases": [
+      16,
+      32
+    ],
+    "sample_interval_s": 5e-06
+  },
+  "peak_rss_kib": 121824,
+  "production_gate": "HOLD",
+  "production_source_sha256": {
+    "config.json": "4218627f9adf0dc79ce61ee5e10bf65f7803eca1a459f57eb834ad64cb4d4188",
+    "mpm/config_mpm.py": "7375825a849759fbcdfcb6deeff1367f9c356ac575dbf28a803a410274a5cb95",
+    "run_sim.py": "8b4ee6600d6efe32944296acce30f7687e59e0ca39828879180be68586279fad"
+  },
+  "purpose": "rebuild reference fields only; no new reference matrix",
+  "reference_source_sha256": "ad8d8a716faac5b1752ee2f27eff14dca48ec75e284aaa3900ee0a0d9b74e1b3",
+  "run_costs": [
+    {
+      "max_axial_internal_force_N": 5.684341886080802e-14,
+      "max_relative_energy_drift": 9.857036096887191e-08,
+      "n": 16,
+      "runtime_s": 20.363524102140218,
+      "steps": 18000
+    },
+    {
+      "max_axial_internal_force_N": 5.684341886080802e-14,
+      "max_relative_energy_drift": 9.122580132925127e-08,
+      "n": 32,
+      "runtime_s": 78.25480529619381,
+      "steps": 18000
+    }
+  ],
+  "runtime_s": 99.15422627935186,
+  "sample_count_per_case": 451,
+  "termination_reason": "reference_fields_rebuilt_for_common_material_observations",
+  "test_sha256": "d623c48e9edf72896c6d794b191696a2fdb0e656b50dd77ca0b4c1d302e3207a"
+}

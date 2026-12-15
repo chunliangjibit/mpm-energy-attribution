@@ -1,0 +1,21 @@
+{
+  "acceptance_comparison.csv": "f871c2c3ed5204d0c8bf40f79b0aa5771e919992d1255f00999132dece36b779",
+  "command.txt": "e3a9521990bf0efa068ea1bd0ad8c0b1fb43cae6441d610499ffa01d4da1a032",
+  "config.json": "06a7111c72d6a6ee1aa09bc922c48c126df58329167375b093a3add5b0b39329",
+  "environment.json": "ebaaf7ea749c00377f8a0fffb0c2f90f29660df0e75c0b7781bbebe1b318e94d",
+  "execution.json": "9db64c9772e6d27a458d5349d7b5e310c5833ae442dcc0df94f8551512ce781b",
+  "history_n16_steps64_intact.csv": "8e38e241f37f41a855442f11d94e2289198c772914f58d365c60130f30d43148",
+  "history_n32_steps128_intact.csv": "ce68521bbdc59db4860a5221d27ac8235791eb15410102e4ee47b2dd92a20ae5",
+  "history_n32_steps32_intact.csv": "93ddfd027f305cb76f36c837f2acc26e086c3814a7b7974bca0b1af53f40e0a1",
+  "history_n32_steps64_affine_null.csv": "8e2ba46b85c32987e4336b14e9a0aa3ab099c354a673c107aad14e28a1839408",
+  "history_n32_steps64_affine_reset.csv": "bb69c61972719265b4006798cad93ee3e41bb9645fd3898d87bf035bfa8eac00",
+  "history_n32_steps64_declared_pic.csv": "315300555f101de0c5bcf1c74ce3b38465afadd8970ab3051f5cbfcdca8152ef",
+  "history_n32_steps64_intact.csv": "dcaccc2f66409acc3ee71a5008c48393eb6a26c68aab0a05028e5265063076cf",
+  "history_n32_steps64_velocity_rotation.csv": "28059f49644ee6b40975ccdf7ae9bd9fad766429dbc44275a1741bea7f359328",
+  "history_n64_steps64_intact.csv": "35ea6174709e4da862d5239e66c26a767ec774c92b6c8b3dbab3f440c3adc3ad",
+  "reference.json": "c987bc06c7bfd5bf27047f1178f3b4f83e4b9cab3b08683a4b3981ea07b3fcb2",
+  "source_runner.py": "38c7e6824bfdf200e170111e0b2f89fc67a16a4787f8a720028e31a99f09e2d2",
+  "state.snapshot.npz": "d48b0e44632f5ac4f30f60efe902f9d9bf05182aa66393640218ac3f3dd1f954",
+  "summary.json": "80d158eb1cbdd51bc2f307c119ddef16b4066bb5ad2552e3772ffd1233f5acfd",
+  "trajectory_comparison.csv": "e9628add6c1844b110859c2e513053bcf87da28bebbf341e64655c9fb91e746b"
+}

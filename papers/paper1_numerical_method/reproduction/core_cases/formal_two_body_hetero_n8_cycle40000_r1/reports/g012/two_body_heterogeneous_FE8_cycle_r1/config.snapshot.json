@@ -1,0 +1,11 @@
+{
+  "cells": 8,
+  "initial_gap_m": 5e-05,
+  "initial_speed_mps": 1.0,
+  "stiffness_N_per_m3": 1000000000.0,
+  "endpoint_s": 0.005,
+  "max_step_s": 1e-06,
+  "rtol": 1e-09,
+  "atol": 1e-11,
+  "material": "steel and target elastic inputs, neo-Hookean on both bodies"
+}

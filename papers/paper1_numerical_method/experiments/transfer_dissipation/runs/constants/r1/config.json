@@ -1,0 +1,30 @@
+{
+ "jobs": [
+  "quad continuum APIC",
+  "quad continuum PIC",
+  "cubic continuum APIC",
+  "cubic continuum PIC",
+  "quad ppc=1 o=0 APIC",
+  "quad ppc=1 o=1/10 APIC",
+  "quad ppc=1 o=1/4 APIC",
+  "quad ppc=1 o=1/2 APIC",
+  "quad ppc=2 o=0 APIC",
+  "quad ppc=2 o=1/10 APIC",
+  "quad ppc=2 o=1/4 APIC",
+  "quad ppc=2 o=1/2 APIC",
+  "quad ppc=3 o=0 APIC",
+  "quad ppc=3 o=1/10 APIC",
+  "quad ppc=3 o=1/4 APIC",
+  "quad ppc=3 o=1/2 APIC",
+  "quad ppc=4 o=0 APIC",
+  "quad ppc=4 o=1/10 APIC",
+  "quad ppc=4 o=1/4 APIC",
+  "quad ppc=4 o=1/2 APIC",
+  "quad ppc=2 o=0 PIC",
+  "quad ppc=2 o=1/2 PIC",
+  "cubic ppc=1 o=0 APIC",
+  "cubic ppc=1 o=1/2 APIC",
+  "cubic ppc=2 o=0 APIC",
+  "cubic ppc=2 o=1/2 APIC"
+ ]
+}

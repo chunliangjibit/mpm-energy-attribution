@@ -1,0 +1,7 @@
+{
+  "all_node_p2g_error": 4.85722573273506e-17,
+  "basis_derivative_error": 1.7114146544372488e-08,
+  "virtual_work_error": 3.770907197608864e-12,
+  "rigid_translation_error": 5.68295410730002e-15,
+  "exact_reference_energy_error": 2.168404344971009e-19
+}

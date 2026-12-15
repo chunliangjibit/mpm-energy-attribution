@@ -1,0 +1,5 @@
+{
+  "formula": "u=U*t+s*A*cos(pi*X)*sin(pi*t)/pi; v=du/dt",
+  "uncertainty": "analytic linear PDE, floating evaluation only",
+  "code_sha256": "76a4abd5255f96663ad54d711b2cfe781d5f912c58e97c969dd198dad455e6d1"
+}

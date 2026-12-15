@@ -1,0 +1,349 @@
+[
+  {
+    "field": "step",
+    "shape": [],
+    "dtype": "int64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "84e5069e5e40f34f0b9150f462924e4b6f913459fa1b7b24916248eadd9398ff"
+  },
+  {
+    "field": "time_s",
+    "shape": [],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f1ef5e85db8e11015a703bb6000c97222fdcd93d7705e23fc04ccfdb153c5b4a"
+  },
+  {
+    "field": "wall_impulse_Ns",
+    "shape": [],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  {
+    "field": "initial_physical_energy_J",
+    "shape": [],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "ac48cb6bfcbddec05730dccd8a6d2ad68b31e43ea2dbe9b6e72b68dba2cd1e53"
+  },
+  {
+    "field": "initial_axial_momentum_Ns",
+    "shape": [],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "3a90a21dab2a0ce3506abe190d43813724f744ab39e1d4664ad7f4f4f545ce5c"
+  },
+  {
+    "field": "reference_nodes",
+    "shape": [
+      50,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "b7619d2e9587a56d9e58175e2da648e995a68870f1b011260bd5ae9f4ae05841"
+  },
+  {
+    "field": "corner_mass",
+    "shape": [
+      50
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "75b72a5d6ef7e48de9487db80e30d87b02928fdcc71dd5d73896dde5efe48a7e"
+  },
+  {
+    "field": "displacement",
+    "shape": [
+      50,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "773be055ea8f5e7daebdf383080a8141312266f92d23746d2c9500fd45b0281d"
+  },
+  {
+    "field": "velocity",
+    "shape": [
+      50,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "92bb94e8e2518b670c0ce7f842cba18025463de04d6d41f72a3556f01f7805f5"
+  },
+  {
+    "field": "particle_x",
+    "shape": [
+      128,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "c22ea95ed94b4b2e8751e434152982a25b9898d2de29f11fabaa08301d677df9"
+  },
+  {
+    "field": "particle_v",
+    "shape": [
+      128,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "3042379a790ea47a63bd0b1577c2c614aeed87479e0d8800e0e3227e487c2ccb"
+  },
+  {
+    "field": "particle_C",
+    "shape": [
+      128,
+      2,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "a3a3343df06aa5424ad5bb00dad5127011662a0e68426ff52ff134d272536505"
+  },
+  {
+    "field": "particle_F",
+    "shape": [
+      128,
+      2,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "3147be69124d835ed2836d4c1a4e53cfc664b53a5f762b77cb6817b704c3f306"
+  },
+  {
+    "field": "particle_Ftheta",
+    "shape": [
+      128
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "35993508aa55d2b882f48764a6c8d3d378e39b0b4ad79f15ddec1a25a22bcd81"
+  },
+  {
+    "field": "point_ids",
+    "shape": [
+      128,
+      4
+    ],
+    "dtype": "int64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "6187b15e4d3e486300fa96775b1f6321665869cdd8c4945204b574fbb1c61569"
+  },
+  {
+    "field": "shape",
+    "shape": [
+      128,
+      4
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "df00e3c199c4a9a824b36b3bda95d498cda582f3aace2fd4a84d5aceeba48364"
+  },
+  {
+    "field": "derivatives",
+    "shape": [
+      128,
+      4,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "96e499f0bdec8c680da3f5077eb7f3d7949779678d8313ef9c6175f139b91c23"
+  },
+  {
+    "field": "quadrature_ids",
+    "shape": [
+      32,
+      4
+    ],
+    "dtype": "int64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "4ceae543381e20618f4cb9bf6b0b850a5f2bdb948eb0c5832a987931da023d3b"
+  },
+  {
+    "field": "quadrature_shape",
+    "shape": [
+      32,
+      4,
+      4
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "df00e3c199c4a9a824b36b3bda95d498cda582f3aace2fd4a84d5aceeba48364"
+  },
+  {
+    "field": "quadrature_derivatives",
+    "shape": [
+      32,
+      4,
+      4,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "96e499f0bdec8c680da3f5077eb7f3d7949779678d8313ef9c6175f139b91c23"
+  },
+  {
+    "field": "quadrature_radius",
+    "shape": [
+      32,
+      4
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "66b2ef6eb2ba42e388878782f0d39a6705285591b109b200db65119ce5e16817"
+  },
+  {
+    "field": "quadrature_weight",
+    "shape": [
+      32,
+      4
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f81ceb1d208d6779b9be0523d9bb85ecabbb5580ce131fa5b81343b9fcd2ead6"
+  },
+  {
+    "field": "quadrature_shear",
+    "shape": [
+      32,
+      1
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "c6768354b1adf1564021fd375595c6ced364d9d3334065076589fd8e7154fbad"
+  },
+  {
+    "field": "quadrature_lame",
+    "shape": [
+      32,
+      1
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "148e8d9cfbb272f0852fbc78ceabd045618e29bbee492500855e9a3d297e8fbd"
+  },
+  {
+    "field": "sampled_u",
+    "shape": [
+      1001,
+      50,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "a7e14ee592e1e289ec8b998aa4e877f1adb8a0dfe612881108b9b1f1249f51f8"
+  },
+  {
+    "field": "sampled_b",
+    "shape": [
+      1001,
+      50,
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "f64fdddf83446f9bb8a5874ae8b434926f066ef46b2c6843155fcecff3dfacfe"
+  },
+  {
+    "field": "sampled_time_s",
+    "shape": [
+      1001
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "19b355938ffd5798ae49aa62fae9c79ebbfca06fa510a9f58e895eb3592c386a"
+  },
+  {
+    "field": "face_pairs",
+    "shape": [
+      2,
+      4,
+      2
+    ],
+    "dtype": "int64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "c66519545d042353bf56d59f2982315e2406ddffb27d5f97f5673d44d62991dc"
+  },
+  {
+    "field": "body_node_count",
+    "shape": [],
+    "dtype": "int64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "bf5b0e89f1caed18c8d6ff15d17ecc5c6e0c89510b4bc6d7b4b51d4ed30999cb"
+  },
+  {
+    "field": "body_contact_impulse_Ns",
+    "shape": [
+      2
+    ],
+    "dtype": "float64",
+    "exact": true,
+    "max_absolute_difference": 0.0,
+    "scaled_difference": 0.0,
+    "replay_array_sha256": "8f17570fdcbfb72992010a1b9b56c4438aa3af501c4ccd1b5ecd5acb85b21060"
+  }
+]

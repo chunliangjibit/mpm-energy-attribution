@@ -1,0 +1,7 @@
+package,classification,execution_exit,source_identities,external_references,state,history_rows,scope
+reports/g011/sem_line16/r1,negative_screen,1,5,0,declared SHA matched,17,archived p=4 reference; no production rerun
+reports/g011/sem_line32/r1,negative_screen,1,5,0,declared SHA matched,17,archived p=4 reference; no production rerun
+reports/g011/sem_line64/r1,local_contract_passed,0,5,0,declared SHA matched,17,archived p=4 reference; no production rerun
+reports/g011/sem_annulus32/r1,diagnostic_only,0,6,0,declared SHA matched,17,archived p=4 reference; no production rerun
+reports/g011/sem_annulus64/r1,diagnostic_only,0,6,0,declared SHA matched,17,archived p=4 reference; no production rerun
+reports/g011/sem_annulus128/r1,diagnostic_only,0,6,0,declared SHA matched,17,archived p=4 reference; no production rerun

@@ -1,0 +1,30 @@
+{
+ "case": {
+  "ppc": 2,
+  "offset": 0.381,
+  "basis": "quad",
+  "scheme": "apic"
+ },
+ "ns": [
+  32,
+  64,
+  128
+ ],
+ "Ns": [
+  256,
+  512,
+  1024,
+  2048,
+  4096,
+  8192
+ ],
+ "offsets_for_stencil_check": [
+  0.1,
+  0.25,
+  0.381,
+  0.5
+ ],
+ "source": "runs/bloch_period/r2",
+ "series": "Re = (1+y)[-q/4 - theta^2/8 + eps/4 - eps^2/(8 theta^2) - 5 q eps/8], Im = (1+y)[theta/4 - eps/(4 theta) - q theta/4 + 5 eps theta/24 + q eps/(4 theta) - 5 eps^2/(16 theta)]",
+ "error_scale": "(kh)^2/16 + omega dt/4 + (1-g)/(4 omega dt)"
+}

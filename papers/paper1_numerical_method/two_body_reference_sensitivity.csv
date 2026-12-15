@@ -1,0 +1,6 @@
+kind,left,right,position_RMS_m,velocity_RMS_mps,scope
+same_reference_time,reports/g012/two_body_FE4_cycle_r2,reports/g012/two_body_FE4_cycle_r3_halfstep,3.012510279997007e-13,3.561135068982338e-09,common coarse nodes; empirical sensitivity only
+heterogeneous_reference_time,reports/g012/two_body_heterogeneous_FE4_cycle_r1,reports/g012/two_body_heterogeneous_FE4_cycle_r2_halfstep,1.2392723438747665e-12,3.1772203898440924e-09,common coarse nodes; empirical sensitivity only
+same_space4_8,reports/g012/two_body_FE4_cycle_r2,reports/g012/two_body_FE8_cycle_r1,2.979483798878053e-07,0.0011324731133127534,common coarse nodes; empirical sensitivity only
+same_space8_16,reports/g012/two_body_FE8_cycle_r1,reports/g012/two_body_FE16_cycle_r1,7.248834800940813e-08,0.0008999656222761052,common coarse nodes; empirical sensitivity only
+heterogeneous_space4_8,reports/g012/two_body_heterogeneous_FE4_cycle_r1,reports/g012/two_body_heterogeneous_FE8_cycle_r1,9.735686926372591e-07,0.003165878416382102,common coarse nodes; empirical sensitivity only

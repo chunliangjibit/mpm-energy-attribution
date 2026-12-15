@@ -1,0 +1,19 @@
+package,classification,termination,execution_exit,source_identities,referenced_artifacts,state,history_rows,scope
+reports/g011/relative_geometry/r1,local_contract_passed,completed_four_static_states,0,8,0,declared SHA matched,4,artifact identity; no numerical rerun
+reports/g011/staggered_annulus32/r1,negative_screen,completed_actual_nonlinear_host_2us,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/staggered_annulus32_relative/r1,negative_screen,completed_actual_nonlinear_host_2us,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/staggered_annulus64_relative/r1,diagnostic_only,completed_actual_nonlinear_host_2us,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/staggered_annulus128_relative/r1,diagnostic_only,completed_actual_nonlinear_host_2us,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/staggered_annulus64_time/r1,diagnostic_only,completed_actual_nonlinear_host_2us,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/annulus_response_audit/r1,diagnostic_only,completed_saved_field_audit,0,26,14,not_declared; derived audit,51,artifact identity; no numerical rerun
+reports/g011/annulus_tangent/r1,diagnostic_only,completed_independent_tangent_dynamics,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/annulus_tangent128/r1,diagnostic_only,completed_independent_tangent_dynamics,0,7,0,declared SHA matched,17,artifact identity; no numerical rerun
+reports/g011/linear_causal_annulus/r1,diagnostic_only,completed_linear_continuum_reference_audit,0,9,2,not_declared; derived audit,34,artifact identity; no numerical rerun
+reports/g011/corner_axis8/r1,negative_screen,completed_actual_axis_manufactured_host_dynamics,1,6,0,declared SHA matched,41,artifact identity; no numerical rerun
+reports/g011/corner_axis16/r1,local_contract_passed,completed_actual_axis_manufactured_host_dynamics,0,6,0,declared SHA matched,41,artifact identity; no numerical rerun
+reports/g011/corner_axis32/r1,local_contract_passed,completed_actual_axis_manufactured_host_dynamics,0,6,0,declared SHA matched,41,artifact identity; no numerical rerun
+reports/g011/corner_axis32_time/r1,local_contract_passed,completed_actual_axis_manufactured_host_dynamics,0,6,0,declared SHA matched,41,artifact identity; no numerical rerun
+reports/g011/axis_measure_audit/r2,diagnostic_only,completed_independent_axis_measure_and_reference_audit,0,20,9,not_declared; derived audit,123,artifact identity; no numerical rerun
+reports/g011/axis_joint_audit/r1,local_contract_passed,completed_joint_axis_manufactured_audit,0,16,9,not_declared; derived audit,41,artifact identity; no numerical rerun
+reports/g011/q2_contract/r1,local_contract_passed,completed_static_contract,0,6,0,declared SHA matched,14,artifact identity; no numerical rerun
+reports/g011/q2_annulus32/r1,diagnostic_only,completed_actual_nonlinear_Q2_2us,0,6,0,declared SHA matched,17,artifact identity; no numerical rerun

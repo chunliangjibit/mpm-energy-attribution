@@ -1,0 +1,2 @@
+endpoint_s,restored_step,history_rows,equal_dynamic_fields,equal_common_saved_frames,extra_checkpoint_frames,source,scope
+0.005,101,40000,28,1001,1,reports/g012/full_endpoint_restart_current_r2,same-machine archived continuous/restart equality; no new integration

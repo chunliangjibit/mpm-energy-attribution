@@ -1,0 +1,3 @@
+branch,history_rows,recorded_first_contact_s,recorded_release_s,sampled_first_contact_s,sampled_release_s
+reference_fields_dt01us_r1,50001,4.9999999999999996e-05,0.0048773,4.9999999999999996e-05,0.0048773
+reference_fields_dt005us_r1,50001,5.005e-05,0.00487725,5.01e-05,0.0048773

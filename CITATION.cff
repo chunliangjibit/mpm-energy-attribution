@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article below and this repository."
+title: "Energy attribution for axisymmetric particle-grid dynamics: reproduction code and archived results"
+type: software
+authors:
+  - family-names: Ji
+    given-names: Chunliang
+  - family-names: Wang
+    given-names: Bo
+  - family-names: Fu
+    given-names: Heng
+  - family-names: Wen
+    given-names: Yushi
+  - family-names: Hu
+    given-names: Diqi
+  - family-names: Bai
+    given-names: Zhiling
+  - family-names: Meng
+    given-names: Fanxing
+  - family-names: Duan
+    given-names: Zhuoping
+preferred-citation:
+  type: article
+  title: "Decoupling energy balance, transfer consistency, and response accuracy in axisymmetric particle-grid dynamics"
+  authors:
+    - family-names: Ji
+      given-names: Chunliang
+    - family-names: Wang
+      given-names: Bo
+    - family-names: Fu
+      given-names: Heng
+    - family-names: Wen
+      given-names: Yushi
+    - family-names: Hu
+      given-names: Diqi
+    - family-names: Bai
+      given-names: Zhiling
+    - family-names: Meng
+      given-names: Fanxing
+    - family-names: Duan
+      given-names: Zhuoping
+license: MIT

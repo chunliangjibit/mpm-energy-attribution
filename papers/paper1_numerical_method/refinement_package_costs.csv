@@ -1,0 +1,4 @@
+case,package_runtime_s,package_peak_rss_kb,scope,source
+line_wave,0.7390684201382101,83224,whole package; not cost per resolution,reports/g008_constrained_line_wave_20261007_r1
+two_body,9.670128803001717,92868,whole package; not cost per resolution,reports/g008_constrained_two_body_followup_20261007_r2
+axisymmetric_B2,0.6468248199671507,86992,whole package; not cost per resolution,reports/g008_constrained_axisymmetric_B2_20261007_r1

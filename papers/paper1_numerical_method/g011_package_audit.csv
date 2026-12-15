@@ -1,0 +1,20 @@
+package,classification,termination,execution_exit,source_archives,state,history_rows,scope
+reports/g011/material_wave/r1,local_contract_passed,completed_five_settings,0,6,declared SHA matched,7505,artifact identity; not numerical rerun
+reports/g011/staggered_wave/r1,local_contract_passed,completed_actual_two_body_five_settings,0,7,declared SHA matched,15010,artifact identity; not numerical rerun
+reports/g011/nonuniform_time_.00025/r1,local_contract_passed,completed_fixed_endpoint,0,9,declared SHA matched,400,artifact identity; not numerical rerun
+reports/g011/nonuniform_space8/r1,local_contract_passed,completed_fixed_endpoint,0,9,declared SHA matched,400,artifact identity; not numerical rerun
+reports/g011/nonuniform_fixed_measure/r1,diagnostic_only,completed_saved_state_measurement,0,6,not_declared; derived/static audit,2,artifact identity; not numerical rerun
+reports/g011/nonuniform_load_audit/r1,local_contract_passed,completed_load_audit,0,5,declared SHA matched,6,artifact identity; not numerical rerun
+reports/g011/moving_state/r1,local_contract_passed,completed_four_material_steps,0,10,declared SHA matched,4,artifact identity; not numerical rerun
+reports/g011/release_jump_audit/r1,diagnostic_only,completed_bound_audit,0,8,declared SHA matched,5,artifact identity; not numerical rerun
+reports/g011/release_integral/r2,diagnostic_only,completed_integral_pilot,0,7,declared SHA matched,603,artifact identity; not numerical rerun
+reports/g011/release_integral_oracle/r1,diagnostic_only,completed_oracle_check,0,7,not_declared; derived/static audit,6,artifact identity; not numerical rerun
+reports/g011/material_release_passage/r1,diagnostic_only,completed_passage_pilot,0,7,declared SHA matched,201,artifact identity; not numerical rerun
+reports/g011/p1_material24/r1,negative_screen,completed_actual_midpoint_release,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/p1_material48/r1,negative_screen,completed_actual_midpoint_release,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/p1_material96/r1,negative_screen,completed_actual_midpoint_release,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/staggered48/r1,negative_screen,completed_actual_staggered_midpoint,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/staggered96/r1,candidate_promising,completed_actual_staggered_midpoint,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/staggered192/r1,candidate_promising,completed_actual_staggered_midpoint,0,7,declared SHA matched,1601,artifact identity; not numerical rerun
+reports/g011/staggered192_dt5/r1,candidate_promising,completed_actual_staggered_midpoint,0,7,declared SHA matched,401,artifact identity; not numerical rerun
+reports/g011/staggered192_dt2p5/r1,candidate_promising,completed_actual_staggered_midpoint,0,7,declared SHA matched,801,artifact identity; not numerical rerun

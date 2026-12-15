@@ -1,0 +1,4 @@
+comparison,position_difference_m,velocity_difference_mps,scope
+32_to_64,7.692719533596697e-08,0.147890838935348,maximum sampled RMS; Q1 spatial Cauchy difference
+64_to_128,3.366786224010388e-08,0.12136253776754304,maximum sampled RMS; Q1 spatial Cauchy difference
+Q1_64_maxstep_half,0.0,1.7796711660062002e-12,saved-field time sensitivity; not a strict error bound

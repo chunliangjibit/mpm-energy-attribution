@@ -1,0 +1,4 @@
+cells,dt_us,steps,saved_velocity_RMS_mps,saved_position_RMS_m,final_impulse_difference_Ns,max_internal_Hh_deviation,energy_definition,reference,source
+4,0.125,40000,9.80092719842455e-07,8.811218138724362e-12,8.875917046680115e-06,3.964915264094997e-09,H_h=K_corner+U_elastic+U_contact; not E_samp,reports/g012/two_body_FE4_cycle_r2,reports/g012/formal_two_body_space4_40000_current_r1
+8,0.125,40000,2.9936775032070606e-06,1.1684348516715278e-11,8.392724339501001e-06,3.9638552650344156e-09,H_h=K_corner+U_elastic+U_contact; not E_samp,reports/g012/two_body_FE8_cycle_r1,reports/g012/formal_two_body_space8_40000_current_r1
+16,0.125,40000,7.89939161653904e-06,1.5740484500049463e-11,5.8229179558111355e-06,3.964196841662528e-09,H_h=K_corner+U_elastic+U_contact; not E_samp,reports/g012/two_body_FE16_cycle_r1,reports/g012/formal_two_body_n16_cycle40000_current_r1
